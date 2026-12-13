@@ -19,8 +19,8 @@ export default async function PolicyPage({ params }: Props) {
   if (!p) notFound();
   return (
     <>
-      <PageHero crumbs={[{ href: "/", label: "Home" }, { label: p.title }]} title={p.title} />
-      <article className="policy">
+      <PageHero plain crumbs={[{ href: "/", label: "Home" }, { label: p.title }]} title={p.title} />
+      <article className="policy narrow">
         {p.body ? <PortableText value={p.body} /> : p.paragraphs?.map((t, i) => <p key={i}>{t}</p>)}
       </article>
     </>

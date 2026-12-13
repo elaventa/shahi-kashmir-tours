@@ -19,6 +19,7 @@ export const tourPackage = defineType({
       name: "image", title: "Photo", type: "image", group: "main", options: { hotspot: true },
       description: "Optional. If empty, the illustration below is used.",
     }),
+    defineField({ name: "photo", title: "Demo photo ID (Unsplash)", type: "string", group: "main", description: "Used only when no Photo is uploaded." }),
     defineField({ name: "art", title: "Illustration (fallback)", type: "string", group: "main", options: { list: ART_KEYS } }),
     defineField({ name: "flag", title: "Label on card", type: "string", group: "main", description: "e.g. MOST POPULAR. Leave empty for none." }),
     defineField({

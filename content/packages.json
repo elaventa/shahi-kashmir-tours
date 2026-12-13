@@ -65,7 +65,8 @@
     "text": "A morning walk by the Lidder river, then the drive to Srinagar airport."
    }
   ],
-  "order": 1
+  "order": 1,
+  "photo": "1680701529091-de2a12a7e4b3"
  },
  {
   "slug": "kashmir-honeymoon-package",
@@ -128,7 +129,8 @@
     "text": "Visit Betaab Valley in the morning, then drive to Srinagar airport."
    }
   ],
-  "order": 2
+  "order": 2,
+  "photo": "1616190424298-30f6c2b31b29"
  },
  {
   "slug": "complete-kashmir-tour",
@@ -203,7 +205,8 @@
     "text": "Morning Gondola ride (tickets extra), then drop at Srinagar airport."
    }
   ],
-  "order": 3
+  "order": 3,
+  "photo": "1623996243194-fd281057d568"
  },
  {
   "slug": "gulmarg-ski-trip",
@@ -257,7 +260,8 @@
     "text": "Drive back to Srinagar airport."
    }
   ],
-  "order": 4
+  "order": 4,
+  "photo": "1651509094074-e8acaeb84d8f"
  },
  {
   "slug": "gurez-valley-explorer",
@@ -320,7 +324,8 @@
     "text": "Drive to Srinagar airport."
    }
   ],
-  "order": 5
+  "order": 5,
+  "photo": "1561287437-c69a30664793"
  },
  {
   "slug": "srinagar-gulmarg-short-trip",
@@ -371,6 +376,7 @@
     "text": "Shop for saffron and pashmina, then drop at the airport."
    }
   ],
-  "order": 6
+  "order": 6,
+  "photo": "1715457573748-8e8a70b2c1be"
  }
 ]

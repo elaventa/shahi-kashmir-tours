@@ -11,6 +11,7 @@ export const destination = defineType({
     defineField({ name: "tagline", type: "string" }),
     defineField({ name: "altitude", type: "string" }),
     defineField({ name: "image", title: "Photo", type: "image", options: { hotspot: true } }),
+    defineField({ name: "photo", title: "Demo photo ID (Unsplash)", type: "string", description: "Used only when no Photo is uploaded." }),
     defineField({ name: "art", title: "Illustration (fallback)", type: "string", options: { list: ART_KEYS } }),
     defineField({ name: "description", type: "array", of: [{ type: "text" }], description: "One paragraph per item." }),
     defineField({ name: "highlights", type: "array", of: [{ type: "string" }] }),

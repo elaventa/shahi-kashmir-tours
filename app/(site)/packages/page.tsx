@@ -1,53 +1,53 @@
 import type { Metadata } from "next";
+import { Arrow } from "@/components/Decor";
 import PackageGrid from "@/components/PackageGrid";
 import PageHero from "@/components/PageHero";
-import ParallaxBand from "@/components/ParallaxBand";
+import Story from "@/components/Story";
 import TripFinder from "@/components/TripFinder";
-import { HowItWorks } from "@/components/Sections";
 import { toCard } from "@/lib/cards";
-import { getPackages, getSettings } from "@/lib/content";
+import { getPackages, getReviews, getSettings } from "@/lib/content";
 import { inr, waLink } from "@/lib/format";
+import { photo, PH } from "@/lib/photos";
 
 export async function generateMetadata(): Promise<Metadata> {
   const pkgs = await getPackages();
   const from = Math.min(...pkgs.map((p) => p.price));
   return {
-    title: "Kashmir Tour Packages",
-    description: `${pkgs.length} all-inclusive Kashmir tour packages from ${inr(from)} per person — honeymoon, family, snow and offbeat trips with hotels, cab and meals included.`,
+    title: "Kashmir Tour Packages — Private Journeys",
+    description: `${pkgs.length} private, all-inclusive Kashmir journeys from ${inr(from)} per person — honeymoon, family, snow and offbeat trips with hotels, cab and meals included.`,
     alternates: { canonical: "/packages" },
   };
 }
 
 export default async function PackagesPage() {
-  const [pkgs, s] = await Promise.all([getPackages(), getSettings()]);
+  const [pkgs, s, reviews] = await Promise.all([getPackages(), getSettings(), getReviews()]);
   const cards = pkgs.map(toCard);
   return (
     <>
-      <PageHero crumbs={[{ href: "/", label: "Home" }, { label: "Packages" }]} title="Kashmir tour packages"
-        text="Every trip is private and all-inclusive: hotels or houseboat, breakfast and dinner, a private cab with driver, airport transfers and sightseeing." />
-      <section style={{ paddingTop: "2.5rem" }}>
+      <PageHero crumbs={[{ href: "/", label: "Home" }, { label: "Journeys" }]} img={photo(PH.lake, 2000)} title="Private journeys through Kashmir"
+        text="Every journey is private and all-inclusive: handpicked hotels and houseboats, breakfast and dinner, your own cab and driver, airport transfers and sightseeing." />
+      <section className="sec">
         <div className="wrap">
-          <PackageGrid packages={cards} />
-          <div className="helper reveal">
-            <p>Want something different?<span>We can change any trip: add days, swap places or upgrade hotels.</span></p>
-            <a href={waLink(s.whatsapp, "Hello Shahi Kashmir Tours! I'd like a custom Kashmir trip.")} target="_blank" rel="noopener" className="btn btn-line">Plan a custom trip</a>
+          <PackageGrid packages={cards} heading={<div className="reveal"><div className="caps sm gold">{pkgs.length} journeys</div><h2 className="display md" style={{ marginTop: ".8rem" }}>Choose your Kashmir</h2></div>} />
+          <div className="custom-note reveal">
+            <span className="script">Something different in mind?</span>
+            <a href={waLink(s.whatsapp, "Hello Shahi Kashmir Tours! I'd like a custom Kashmir trip.")} target="_blank" rel="noopener" className="tlink">Design a custom trip <Arrow /></a>
           </div>
         </div>
       </section>
-      <section style={{ paddingTop: 0 }}>
-        <div className="wrap">
-          <div className="finder reveal" id="finder">
-            <div>
-              <span className="eyebrow">Can&apos;t decide?</span>
-              <h2>Find your trip in 3 taps</h2>
-              <p className="sub">Answer three quick questions and we&apos;ll suggest the best package for you.</p>
-            </div>
-            <TripFinder packages={cards} />
+      <section style={{ paddingBottom: "clamp(80px,10vw,140px)" }}>
+        <Story img={photo(PH.review, 1600)!} reviews={reviews} />
+      </section>
+      <section className="sec" style={{ paddingTop: 0 }} id="finder">
+        <div className="wrap finder">
+          <div className="reveal">
+            <div className="caps sm gold">Not sure where to start?</div>
+            <h2 className="display md" style={{ margin: ".8rem 0 1rem" }}>Find your journey in three taps</h2>
+            <p className="lead">Answer three quick questions and we&apos;ll suggest the trip that suits you best.</p>
           </div>
+          <div className="reveal d1"><TripFinder packages={cards} /></div>
         </div>
       </section>
-      <ParallaxBand href={`/packages/${(pkgs.find((p) => p.tags.includes("snow")) || pkgs[0]).slug}`} cta="See our winter trip" />
-      <HowItWorks s={s} />
     </>
   );
 }

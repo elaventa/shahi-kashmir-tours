@@ -25,7 +25,7 @@ export default function BookingPanel({ p, tiers, whatsapp, phone, note }: Props)
     const e = { date: !date, name: name.trim().length < 2, tel: tel.replace(/\D/g, "").length < 10 };
     setErr(e);
     if (e.date || e.name || e.tel) {
-      panel.current?.querySelector(".field.err")?.scrollIntoView({ behavior: "smooth", block: "center" });
+      panel.current?.querySelector(".fld.err")?.scrollIntoView({ behavior: "smooth", block: "center" });
       return;
     }
     const nice = new Date(date).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
@@ -54,24 +54,25 @@ export default function BookingPanel({ p, tiers, whatsapp, phone, note }: Props)
             <div className="ok">✓</div>
             <h2>Request ready!</h2>
             <p>WhatsApp has opened with your trip details. Just press <b>send</b> and our team will reply with hotel names and confirmation.</p>
-            <a className="btn btn-line btn-block" href={telLink(phone)}>WhatsApp didn&apos;t open? Call {phone}</a>
+            <a className="pill pill-line pill-block" href={telLink(phone)}>WhatsApp didn&apos;t open? Call {phone}</a>
             <button className="linkbtn" style={{ marginTop: "1rem" }} onClick={() => setSent(false)}>Edit my request</button>
           </div>
         ) : (
           <>
-            <h2>Book this trip</h2>
-            <p className="s">No payment now. We&apos;ll confirm on WhatsApp.</p>
-            <label className={`field${err.date ? " err" : ""}`}>
+            <h2>Reserve your journey</h2>
+            <p className="s">No payment now — we confirm everything on WhatsApp.</p>
+            <div className="from"><b>{inr(pp)}</b><small>per person · {tier}</small></div>
+            <label className={`fld${err.date ? " err" : ""}`}>
               <span>Travel date</span>
               <input type="date" min={minDate} value={date} onChange={(e) => { setDate(e.target.value); setErr({ ...err, date: false }); }} />
               <em className="msg">Please pick a travel date</em>
             </label>
-            <div className="field">
+            <div className="fld">
               <span>Travellers</span>
               <Step label="Adults" sub="12+ years" v={ad} set={setAd} min={1} />
               <Step label="Children" sub="Under 12 · priced in your quote" v={ch} set={setCh} min={0} />
             </div>
-            <div className="field">
+            <div className="fld">
               <span>Hotel type</span>
               <div className="tiers" role="radiogroup">
                 {tiers.map((t) => (
@@ -89,17 +90,17 @@ export default function BookingPanel({ p, tiers, whatsapp, phone, note }: Props)
               {ad === 1 && <div><span>Single room supplement</span><span>In your quote</span></div>}
               <div className="tot"><span>Estimated total</span><b>{inr(total)}</b></div>
             </div>
-            <label className={`field${err.name ? " err" : ""}`}>
+            <label className={`fld${err.name ? " err" : ""}`}>
               <span>Your name</span>
               <input autoComplete="name" placeholder="Full name" value={name} onChange={(e) => { setName(e.target.value); setErr({ ...err, name: false }); }} />
               <em className="msg">Please enter your name</em>
             </label>
-            <label className={`field${err.tel ? " err" : ""}`}>
+            <label className={`fld${err.tel ? " err" : ""}`}>
               <span>WhatsApp number</span>
               <input type="tel" inputMode="tel" autoComplete="tel" placeholder="10-digit mobile number" value={tel} onChange={(e) => { setTel(e.target.value); setErr({ ...err, tel: false }); }} />
               <em className="msg">Please enter a valid mobile number</em>
             </label>
-            <button className="btn btn-wa btn-block" onClick={send}>💬 Send booking request</button>
+            <button className="pill pill-teal pill-block" onClick={send}>Send booking request on WhatsApp</button>
             <div className="assure">
               <span>{note}</span>
               <span>Free changes before you confirm</span>
@@ -111,7 +112,7 @@ export default function BookingPanel({ p, tiers, whatsapp, phone, note }: Props)
       {!sent && (
         <div className="pbar">
           <div><small>{inr(pp)} × {ad} · {tier}</small><b>{inr(total)}</b></div>
-          <a className="btn btn-gold" href="#book">Book this trip</a>
+          <a className="pill pill-teal" href="#book">Book this journey</a>
         </div>
       )}
     </>

@@ -3,7 +3,8 @@ import Link from "next/link";
 import { useState } from "react";
 import { durationLabel, inr } from "@/lib/format";
 import type { CardPkg } from "./PackageCard";
-import Media from "./Media";
+import Img from "./Img";
+import { Arrow } from "./Decor";
 
 const Q = [
   { q: "Who's travelling?", k: "who", o: [["💑", "Couple", "couple"], ["👨‍👩‍👧", "Family", "family"], ["🧑‍🤝‍🧑", "Friends", "friends"], ["🎒", "Solo", "solo"]] },
@@ -41,15 +42,15 @@ export default function TripFinder({ packages }: { packages: CardPkg[] }) {
     const p = suggest(a, packages);
     return (
       <div>
-        <div className="bar"><span style={{ width: "100%" }} /></div>
-        <small className="eyebrow">We suggest</small>
+        <div className="qbar"><span style={{ width: "100%" }} /></div>
+        <small className="caps xs gold">We suggest</small>
         <div className="match" style={{ marginTop: ".6rem" }}>
-          <Media className="pic" src={p.img} art={p.art} alt={p.title} />
+          <div className="pic"><Img src={p.img} art={p.art} alt={p.title} /></div>
           <div>
             <h4>{p.title}</h4>
             <p>{durationLabel(p)} · from {inr(p.price)} per person<br />Best for {p.bestFor.toLowerCase()}</p>
             <div className="acts">
-              <Link className="btn btn-gold" href={`/packages/${p.slug}`}>View plan &amp; book</Link>
+              <Link className="pill pill-teal" href={`/packages/${p.slug}`}>View the journey <Arrow /></Link>
               <button className="linkbtn" onClick={() => { setA({}); setI(0); }}>Start again</button>
             </div>
           </div>
@@ -60,15 +61,15 @@ export default function TripFinder({ packages }: { packages: CardPkg[] }) {
   const s = Q[i];
   return (
     <div>
-      <div className="bar"><span style={{ width: `${((i + 1) / Q.length) * 100}%` }} /></div>
-      <small className="eyebrow">Step {i + 1} of {Q.length}</small>
+      <div className="qbar"><span style={{ width: `${((i + 1) / Q.length) * 100}%` }} /></div>
+      <small className="caps xs gold">Step {i + 1} of {Q.length}</small>
       <div className="qt">{s.q}</div>
       <div className="opts">
         {s.o.map((o) => (
           <button key={o[2]} onClick={() => { setA({ ...a, [s.k]: o[2] }); setI(i + 1); }}><span>{o[0]}</span>{o[1]}</button>
         ))}
       </div>
-      {i > 0 && <button className="linkbtn" style={{ marginTop: ".8rem" }} onClick={() => setI(i - 1)}>← Back</button>}
+      {i > 0 && <button className="linkbtn" style={{ marginTop: "1rem" }} onClick={() => setI(i - 1)}>← Back</button>}
     </div>
   );
 }

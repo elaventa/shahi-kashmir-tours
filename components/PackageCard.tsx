@@ -1,31 +1,26 @@
 import Link from "next/link";
-import { durationLabel, inr } from "@/lib/format";
+import { inr } from "@/lib/format";
 import type { TourPackage } from "@/lib/types";
-import Media from "./Media";
+import { Arrow } from "./Decor";
+import Img from "./Img";
 
 export type CardPkg = Pick<TourPackage, "slug" | "title" | "nights" | "price" | "flag" | "tags" | "bestFor" | "bestTime" | "extras" | "stops" | "art"> & { img?: string | null };
 
-export default function PackageCard({ p, hidden }: { p: CardPkg; hidden?: boolean }) {
+export default function PackageCard({ p, hidden, delay = 0 }: { p: CardPkg; hidden?: boolean; delay?: number }) {
   return (
-    <Link href={`/packages/${p.slug}`} className={`card reveal${hidden ? " hide" : ""}`} aria-label={`${p.title}, ${durationLabel(p)}, from ${inr(p.price)} per person`}>
-      <div className="pic">
-        <Media className="media pmedia" src={p.img} art={p.art} alt={p.title} style={{ height: "100%" }} speed={-0.07} />
-        <span className="badge">{durationLabel(p)}</span>
+    <Link href={`/packages/${p.slug}`} className={`jcard reveal d${delay}${hidden ? " hide" : ""}`} aria-label={`${p.title}, ${p.nights} nights, from ${inr(p.price)} per person`}>
+      <div className="ph">
+        <Img src={p.img} art={p.art} alt={p.title} speed={-0.06} />
         {p.flag && <span className="flag">{p.flag}</span>}
+        <span className="dur">{p.nights} nights · {p.nights + 1} days</span>
       </div>
-      <div className="body">
+      <div className="meta">
         <h3>{p.title}</h3>
-        <div className="stops">{p.stops.map((s, i) => <span key={i}>{s.place}{s.nights ? ` · ${s.nights}N` : ""}</span>)}</div>
-        <div className="meta">
-          <span>👍 <b>Best for:</b> {p.bestFor}</span>
-          <span>📅 <b>Best time:</b> {p.bestTime}</span>
-          {p.extras.length > 0 && <span>➕ <b>Also included:</b> {p.extras.join(", ")}</span>}
+        <div className="route">{p.stops.map((s) => s.place).join("  ·  ")}</div>
+        <div className="foot">
+          <span className="price">from <b>{inr(p.price)}</b> pp</span>
+          <span className="go" aria-hidden="true"><Arrow /></span>
         </div>
-        <div className="price-row">
-          <div className="price"><small>From, per person</small><b>{inr(p.price)}</b></div>
-          <div className="price-note">{inr(p.price * 2)}<br />for 2 people</div>
-        </div>
-        <span className="btn btn-gold btn-block">View plan &amp; book</span>
       </div>
     </Link>
   );

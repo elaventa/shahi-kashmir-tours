@@ -1,4 +1,5 @@
 import { imageUrl } from "@/sanity/image";
+import { photo } from "./photos";
 import type { TourPackage } from "./types";
 import type { CardPkg } from "@/components/PackageCard";
 
@@ -6,5 +7,5 @@ import type { CardPkg } from "@/components/PackageCard";
 export const toCard = (p: TourPackage): CardPkg => ({
   slug: p.slug, title: p.title, nights: p.nights, price: p.price, flag: p.flag || null, tags: p.tags,
   bestFor: p.bestFor, bestTime: p.bestTime, extras: p.extras, stops: p.stops, art: p.art || null,
-  img: imageUrl(p.image, 800),
+  img: imageUrl(p.image, 900) || photo(p.photo, 900),
 });
