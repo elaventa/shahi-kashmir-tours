@@ -57,5 +57,17 @@ export const HERO_CLIPS: { landscape: Clip[]; portrait: Clip[] } = {
   ],
 };
 
+/**
+ * Optional single-file hero film (stitched from the clips above with scripts/make-hero-film.sh).
+ * When these are set, the hero plays one looping file instead of chaining the clips.
+ */
+export type Film = { src: string; hd?: string; poster: string };
+export const HERO_FILM: { landscape: Film | null; portrait: Film | null } = {
+  // 25s seamless loop: Dal Lake in snow → Nigeen Lake → chinar autumn → shikara on Dal → Himalayan villages
+  landscape: { src: "/video/hero-film-720p.mp4", hd: "/video/hero-film-1080p.mp4", poster: "/video/hero-film-1080p-poster.jpg" },
+  // 15s seamless loop for phones: Gulmarg Gondola → shikara on Dal → winter mist on Dal
+  portrait: { src: "/video/hero-film-vertical.mp4", poster: "/video/hero-film-vertical-poster.jpg" },
+};
+
 /** The client-supplied valley photo (public/images). */
 export const VALLEY = "/images/kashmir-valley.webp";

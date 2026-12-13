@@ -2,7 +2,7 @@ import Link from "next/link";
 import Carousel from "@/components/Carousel";
 import ContactForm from "@/components/ContactForm";
 import { Arrow, MapPhoto, MaskDefs, Mark, PeaksLine, Torn } from "@/components/Decor";
-import HeroSlideshow from "@/components/HeroSlideshow";
+import HeroFilm from "@/components/HeroFilm";
 import Img from "@/components/Img";
 import PackageGrid from "@/components/PackageGrid";
 import { FaqSection, Seasons } from "@/components/Sections";
@@ -34,7 +34,7 @@ export default async function Home() {
       {/* HERO */}
       <section className="hero">
         <div className="hero-frame">
-          <HeroSlideshow />
+          <HeroFilm />
           <Snow count={45} />
           <div className="hero-in" data-depth="0.18" data-fade="">
             <h1>Private Kashmir<br />Journeys, Locally Crafted</h1>
