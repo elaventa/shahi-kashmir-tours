@@ -1,0 +1,42 @@
+[
+ {
+  "question": "What does \"per person, twin sharing\" mean?",
+  "answer": "The price is for one person when two people share a room. For a couple, multiply by two. If you're travelling alone or with children, we'll quote the exact price for your group.",
+  "order": 1
+ },
+ {
+  "question": "Do I have to pay anything to enquire?",
+  "answer": "No. Sending a request is free. We first confirm availability and hotel names, then you pay an advance to book.",
+  "order": 2
+ },
+ {
+  "question": "How do I reach Kashmir?",
+  "answer": "Fly into Srinagar airport (SXR), which has direct flights from Delhi, Mumbai, Bengaluru and other cities. Our driver meets you at arrivals.",
+  "order": 3
+ },
+ {
+  "question": "When can I see snow?",
+  "answer": "December to February is the main snow season. Gulmarg and Sonamarg usually have snow into March. In summer you can still find snow at high points like Apharwat and the Thajiwas glacier.",
+  "order": 4
+ },
+ {
+  "question": "What is not included in the price?",
+  "answer": "Flights, lunch, Gondola tickets (unless listed), pony rides, local union taxis at Pahalgam and Sonamarg, entry tickets and GST. Each package lists these clearly.",
+  "order": 5
+ },
+ {
+  "question": "Can I change the itinerary?",
+  "answer": "Yes. Every trip is private, so you can add days, skip places or choose different hotels. Just tell us when you send your request.",
+  "order": 6
+ },
+ {
+  "question": "Is it a private trip or a group tour?",
+  "answer": "Always private. You'll have your own cab and driver for the whole trip — no sharing with strangers.",
+  "order": 7
+ },
+ {
+  "question": "What should I pack for winter?",
+  "answer": "Thermal innerwear, a heavy jacket, waterproof boots, gloves, a woollen cap and sunglasses. Snow boots and long coats can also be rented in Gulmarg.",
+  "order": 8
+ }
+]

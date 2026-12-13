@@ -1,0 +1,86 @@
+# Shahi Kashmir Tour & Travels — Website
+
+Next.js 15 (App Router) + Sanity CMS, deployed on Vercel. Booking requests go to WhatsApp.
+
+The site works **straight away without Sanity**: all content lives in `/content/*.json`.
+When you connect a Sanity project, the client edits everything at **`/studio`** and changes appear on the site within about a minute.
+
+## Run locally
+
+```bash
+npm install
+cp .env.example .env.local   # optional until you connect Sanity
+npm run dev                  # http://localhost:3000
+```
+
+## Pages
+
+| URL | What it is |
+|---|---|
+| `/` | Home: hero, how booking works, packages + filters, trip finder, destinations, seasons, FAQ, contact |
+| `/packages` | All packages with filters and the trip finder |
+| `/packages/[slug]` | Package page: route, day-by-day plan, inclusions, and the **booking panel** (date, travellers, hotel type, live total → WhatsApp) |
+| `/destinations`, `/destinations/[slug]` | Travel guide per place + packages that visit it |
+| `/about`, `/contact` | Company story; contact options, map, quick enquiry form |
+| `/policies/terms`, `/privacy`, `/cancellation` | Policy pages |
+| `/studio` | Sanity admin panel (once connected) |
+| `/sitemap.xml`, `/robots.txt` | Generated automatically |
+
+SEO: every page has its own title/description, packages carry `TouristTrip` structured data, and the home page has `TravelAgency` data.
+
+## Connect Sanity (admin panel)
+
+1. Create a project at https://www.sanity.io/manage (free plan is fine). Note the **Project ID**.
+2. In the project, under **API → CORS origins**, add `http://localhost:3000` and your live domain (tick "Allow credentials").
+3. Put the Project ID in `.env.local` (and later in Vercel):
+   ```
+   NEXT_PUBLIC_SANITY_PROJECT_ID=xxxxxxxx
+   NEXT_PUBLIC_SANITY_DATASET=production
+   ```
+4. Copy all current content into Sanity, so the admin panel starts filled in:
+   create a token under **API → Tokens** (Editor), add it as `SANITY_API_WRITE_TOKEN` in `.env.local`, then run
+   ```bash
+   npm run seed
+   ```
+   Remove the token from `.env.local` afterwards; the site never needs it.
+5. Open http://localhost:3000/studio and sign in.
+
+What the client can edit in the admin panel:
+- **Site settings**: phone, WhatsApp number, email, address, what's included / not included, hotel types and their price multipliers
+- **Tour packages**: photo, prices (Standard, plus optional fixed Deluxe/Premium), route, day-by-day plan, filters, label
+- **Destinations**, **FAQs**, **Policy pages**
+- **Guest reviews**: the reviews section only appears once real reviews are added (nothing is made up)
+
+Photos: if a package or destination has no photo, the built-in illustration is shown instead.
+
+## Deploy to Vercel
+
+1. Push this folder to a GitHub repo.
+2. On https://vercel.com → **Add New Project** → import the repo (framework is detected automatically).
+3. Add environment variables: `NEXT_PUBLIC_SITE_URL` (e.g. `https://www.shahikashmirtours.com`), and once Sanity is ready `NEXT_PUBLIC_SANITY_PROJECT_ID` and `NEXT_PUBLIC_SANITY_DATASET`.
+4. Deploy, then add the client's domain under **Settings → Domains**.
+
+## Before going live — checklist
+
+- [ ] Real WhatsApp number, phone, email and address (`content/settings.json` or Sanity → Site settings)
+- [ ] Registration number (or remove it)
+- [ ] Confirm package prices and itineraries with the client
+- [ ] Real cancellation policy and terms (currently placeholders)
+- [ ] About page story (`app/(site)/about/page.tsx`) — currently placeholder copy
+- [ ] Real photos for packages and destinations (upload in Sanity)
+- [ ] Real guest reviews (Sanity → Guest reviews)
+- [ ] `NEXT_PUBLIC_SITE_URL` set to the live domain
+
+## Where things are
+
+```
+app/(site)/        pages (home, packages, destinations, about, contact, policies)
+app/studio/        embedded Sanity Studio
+components/        UI: BookingPanel, PackageGrid, TripFinder, ContactForm, Nav, ...
+content/*.json     built-in content (also used by `npm run seed`)
+lib/content.ts     reads content from Sanity, falls back to /content
+lib/format.ts      prices, hotel-type pricing, WhatsApp links
+lib/art.ts         SVG illustrations used when no photo is uploaded
+sanity/            Sanity client, queries and schemas
+app/globals.css    all styles (colours and fonts at the top)
+```

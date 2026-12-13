@@ -1,0 +1,31 @@
+[
+ {
+  "slug": "terms",
+  "title": "Terms & Conditions",
+  "paragraphs": [
+   "PLACEHOLDER — replace with Shahi Kashmir Tour & Travels' own terms before going live.",
+   "Prices shown on this website are per person on twin sharing and are indicative. The final price is confirmed in writing after we check availability for your dates.",
+   "A booking is confirmed only after we receive the advance payment and send a written confirmation.",
+   "Itineraries may change because of weather, road conditions or local government advisories. We'll always offer the closest available alternative.",
+   "Local union taxis, pony rides and entry tickets are governed by local rules and rates, and are paid directly unless listed as included."
+  ]
+ },
+ {
+  "slug": "privacy",
+  "title": "Privacy Policy",
+  "paragraphs": [
+   "We collect only the details you send us — such as your name, phone number and travel dates — so we can plan and confirm your trip.",
+   "Booking requests on this website are sent through WhatsApp. We don't store your details on this website.",
+   "We share your details only with the hotels, houseboats and drivers needed for your trip. We never sell your information.",
+   "To ask us to delete your details, contact us by WhatsApp or email."
+  ]
+ },
+ {
+  "slug": "cancellation",
+  "title": "Cancellation & Refund Policy",
+  "paragraphs": [
+   "PLACEHOLDER — add Shahi Kashmir Tour & Travels' real cancellation and refund terms here.",
+   "Typical policies state how much of the advance is refunded depending on how many days before travel you cancel, and how refunds for hotels and flights are handled."
+  ]
+ }
+]

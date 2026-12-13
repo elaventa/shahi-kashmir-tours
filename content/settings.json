@@ -1,0 +1,45 @@
+{
+ "companyName": "Shahi Kashmir Tour & Travels",
+ "tagline": "All-inclusive Kashmir holidays, planned by a local team in Srinagar.",
+ "phone": "+91 00000 00000",
+ "whatsapp": "910000000000",
+ "email": "info@shahikashmirtours.com",
+ "address": "Boulevard Road, Dal Lake, Srinagar, Jammu & Kashmir",
+ "hours": "9 AM – 9 PM, every day",
+ "registration": "J&K Tourism reg. no. XXXX",
+ "includes": [
+  "Hotels & houseboat stay",
+  "Breakfast & dinner every day",
+  "Private cab with driver",
+  "Airport pickup & drop",
+  "1-hour shikara ride",
+  "Sightseeing as per plan",
+  "Tolls, parking & driver costs"
+ ],
+ "excludes": [
+  "Flights or train tickets",
+  "Lunch & personal shopping",
+  "Gondola tickets (unless listed)",
+  "Pony rides & local union taxis",
+  "Entry tickets",
+  "GST (5%)"
+ ],
+ "tiers": [
+  {
+   "name": "Standard",
+   "description": "Good 3-star hotels & deluxe houseboat",
+   "multiplier": 1
+  },
+  {
+   "name": "Deluxe",
+   "description": "4-star hotels & premium houseboat",
+   "multiplier": 1.28
+  },
+  {
+   "name": "Premium",
+   "description": "Luxury & heritage stays",
+   "multiplier": 1.7
+  }
+ ],
+ "bookingNote": "No payment needed to send a request. We confirm availability and hotel names first."
+}

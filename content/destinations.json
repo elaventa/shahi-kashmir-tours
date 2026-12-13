@@ -1,0 +1,121 @@
+[
+ {
+  "slug": "srinagar",
+  "name": "Srinagar",
+  "altitude": "1,585 m",
+  "art": "srinagar",
+  "tagline": "Houseboats, shikaras and Mughal gardens",
+  "description": [
+   "Srinagar is the summer capital of Jammu & Kashmir and the starting point of almost every trip. Most visitors spend their first night on a traditional houseboat on Dal Lake or Nigeen Lake.",
+   "Early mornings bring the floating vegetable market, while afternoons are perfect for the terraced Mughal gardens. In the old city you'll find wooden shrines, spice shops and papier-mâché workshops."
+  ],
+  "highlights": [
+   "Shikara ride on Dal Lake",
+   "Nishat & Shalimar Mughal gardens",
+   "Floating vegetable market",
+   "Shankaracharya hill views",
+   "Tulip Garden (spring)",
+   "Old-city markets for pashmina and saffron"
+  ],
+  "bestTime": "All year. Tulip Garden blooms for a few weeks in spring.",
+  "howToReach": "Srinagar airport (SXR) has direct flights from Delhi, Mumbai, Bengaluru and other cities."
+ },
+ {
+  "slug": "gulmarg",
+  "name": "Gulmarg",
+  "altitude": "2,650 m",
+  "art": "gulmarg",
+  "tagline": "Snow, skiing and the famous Gondola",
+  "description": [
+   "Gulmarg, the 'meadow of flowers', becomes one of Asia's best-known ski destinations in winter. The Gulmarg Gondola cable car climbs in two phases, to Kongdoori and then up towards Mount Apharwat.",
+   "In summer the snow gives way to wide green meadows, golf and pony rides, with views across to the high Himalaya."
+  ],
+  "highlights": [
+   "Gulmarg Gondola (Phase 1 & 2)",
+   "Skiing and snowboarding",
+   "Snow-bike and sledge rides",
+   "St. Mary's Church",
+   "Summer meadow walks"
+  ],
+  "bestTime": "December to March for snow; May to September for green meadows.",
+  "howToReach": "About 50 km from Srinagar, roughly a 1.5-hour drive."
+ },
+ {
+  "slug": "pahalgam",
+  "name": "Pahalgam",
+  "altitude": "2,200 m",
+  "art": "pahalgam",
+  "tagline": "River valleys and pine forests",
+  "description": [
+   "Pahalgam sits where the Lidder river meets the Sheshnag stream, surrounded by pine forests and meadows. It's a peaceful place to slow down for a day or two.",
+   "The main valleys — Betaab, Aru and Chandanwari — are reached by local union taxis from the town."
+  ],
+  "highlights": [
+   "Betaab Valley",
+   "Aru Valley",
+   "Chandanwari",
+   "Lidder river walks",
+   "Pony ride to Baisaran meadow"
+  ],
+  "bestTime": "March to November; snow in winter.",
+  "howToReach": "About 95 km from Srinagar, roughly a 2.5–3 hour drive via Pampore's saffron fields."
+ },
+ {
+  "slug": "sonamarg",
+  "name": "Sonamarg",
+  "altitude": "2,730 m",
+  "art": "sonamarg",
+  "tagline": "Mountains and the Thajiwas glacier",
+  "description": [
+   "Sonamarg, the 'meadow of gold', lies along the Sindh river on the road to Ladakh. Snow-capped peaks rise on every side.",
+   "Most visitors walk or ride a pony to the Thajiwas glacier, where there is snow for much of the year."
+  ],
+  "highlights": [
+   "Thajiwas glacier",
+   "Sindh river views",
+   "Snow play and sledging",
+   "Gateway to Zojila pass"
+  ],
+  "bestTime": "April to October; often a day trip in winter.",
+  "howToReach": "About 80 km from Srinagar, roughly a 2.5-hour drive."
+ },
+ {
+  "slug": "doodhpathri",
+  "name": "Doodhpathri",
+  "altitude": "2,730 m",
+  "art": "doodhpathri",
+  "tagline": "Quiet meadows and streams",
+  "description": [
+   "Doodhpathri, the 'valley of milk', is a wide, rolling meadow crossed by clear streams. It sees far fewer visitors than the classic stops.",
+   "It makes a relaxed day trip from Srinagar for families and anyone who wants open space."
+  ],
+  "highlights": [
+   "Rolling green meadows",
+   "Shaliganga stream",
+   "Pony rides",
+   "Picnic spots"
+  ],
+  "bestTime": "April to October.",
+  "howToReach": "About 42 km from Srinagar, roughly a 2-hour drive."
+ },
+ {
+  "slug": "gurez",
+  "name": "Gurez",
+  "altitude": "2,400 m",
+  "art": "gurezDest",
+  "tagline": "A remote valley of wooden villages",
+  "description": [
+   "Gurez is a remote valley along the Kishanganga river, close to the Line of Control. Wooden log houses, Dard-Shina culture and the pyramid-shaped Habba Khatoon peak make it feel like another world.",
+   "The road over the Razdan pass is open only in the warmer months. Visitors need a permit, which we arrange for you."
+  ],
+  "highlights": [
+   "Habba Khatoon peak",
+   "Kishanganga river",
+   "Dawar village",
+   "Log-house homestays",
+   "Starry night skies"
+  ],
+  "bestTime": "May to October (road closed in winter).",
+  "howToReach": "About 125 km from Srinagar via Bandipora and the Razdan pass, roughly a 5–6 hour drive."
+ }
+]

@@ -1,0 +1,376 @@
+[
+ {
+  "slug": "kashmir-winter-holiday",
+  "title": "Kashmir Winter Holiday",
+  "nights": 6,
+  "price": 24999,
+  "tags": [
+   "snow",
+   "family",
+   "couple"
+  ],
+  "flag": "MOST POPULAR",
+  "art": "winter",
+  "bestFor": "Families & couples",
+  "bestTime": "Dec – Mar",
+  "summary": "Snow in Gulmarg, a night on a Dal Lake houseboat and the pine valleys of Pahalgam. Our most-loved winter trip.",
+  "stops": [
+   {
+    "place": "Srinagar",
+    "destination": "srinagar",
+    "nights": 3
+   },
+   {
+    "place": "Gulmarg",
+    "destination": "gulmarg",
+    "nights": 2
+   },
+   {
+    "place": "Pahalgam",
+    "destination": "pahalgam",
+    "nights": 1
+   }
+  ],
+  "extras": [
+   "Gondola Phase 1 tickets",
+   "Beginner ski lesson"
+  ],
+  "itinerary": [
+   {
+    "title": "Arrive in Srinagar",
+    "text": "Our driver meets you at Srinagar airport. Check in to your houseboat, then enjoy a sunset shikara ride on Dal Lake."
+   },
+   {
+    "title": "Srinagar sightseeing",
+    "text": "Visit the Mughal gardens of Nishat and Shalimar, the view from Shankaracharya hill and the old-city markets."
+   },
+   {
+    "title": "Sonamarg day trip",
+    "text": "Drive along the Sindh river to Sonamarg for snow play and sledging. Back to Srinagar by evening."
+   },
+   {
+    "title": "Srinagar to Gulmarg",
+    "text": "A 1.5-hour drive through snowy pine forests. The afternoon is free to enjoy the snow."
+   },
+   {
+    "title": "Gondola & skiing",
+    "text": "Ride the Gulmarg Gondola (Phase 1 included) and take a beginner ski lesson with an instructor."
+   },
+   {
+    "title": "Gulmarg to Pahalgam",
+    "text": "Drive to Pahalgam, stopping at the saffron fields of Pampore on the way."
+   },
+   {
+    "title": "Fly home",
+    "text": "A morning walk by the Lidder river, then the drive to Srinagar airport."
+   }
+  ],
+  "order": 1
+ },
+ {
+  "slug": "kashmir-honeymoon-package",
+  "title": "Kashmir Honeymoon",
+  "nights": 5,
+  "price": 27500,
+  "tags": [
+   "couple"
+  ],
+  "flag": "FOR COUPLES",
+  "art": "honeymoon",
+  "bestFor": "Couples",
+  "bestTime": "All year",
+  "summary": "A romantic trip with a flower-decorated houseboat, a candle-light dinner and quiet time in the mountains.",
+  "stops": [
+   {
+    "place": "Srinagar",
+    "destination": "srinagar",
+    "nights": 2
+   },
+   {
+    "place": "Gulmarg",
+    "destination": "gulmarg",
+    "nights": 2
+   },
+   {
+    "place": "Pahalgam",
+    "destination": "pahalgam",
+    "nights": 1
+   }
+  ],
+  "extras": [
+   "Flower-decorated room",
+   "Candle-light dinner",
+   "Honeymoon cake"
+  ],
+  "itinerary": [
+   {
+    "title": "Arrive in Srinagar",
+    "text": "Airport pickup. Check in to a flower-decorated houseboat with cake and kahwa, followed by a private shikara ride at sunset."
+   },
+   {
+    "title": "Srinagar",
+    "text": "Stroll through the Mughal gardens and enjoy a photoshoot in traditional Kashmiri dress."
+   },
+   {
+    "title": "Srinagar to Gulmarg",
+    "text": "Drive up to Gulmarg. The afternoon is free for the snow or a walk in the pines."
+   },
+   {
+    "title": "Gulmarg",
+    "text": "Ride the Gondola (tickets extra). Candle-light dinner at your hotel in the evening."
+   },
+   {
+    "title": "Gulmarg to Pahalgam",
+    "text": "A scenic drive to Pahalgam and an evening walk by the river."
+   },
+   {
+    "title": "Fly home",
+    "text": "Visit Betaab Valley in the morning, then drive to Srinagar airport."
+   }
+  ],
+  "order": 2
+ },
+ {
+  "slug": "complete-kashmir-tour",
+  "title": "Complete Kashmir Tour",
+  "nights": 7,
+  "price": 29999,
+  "tags": [
+   "family"
+  ],
+  "flag": "",
+  "art": "valley",
+  "bestFor": "Families & first-time visitors",
+  "bestTime": "Mar – Nov",
+  "summary": "All four classic destinations at a relaxed pace — ideal if you want to see the whole valley in one trip.",
+  "stops": [
+   {
+    "place": "Srinagar",
+    "destination": "srinagar",
+    "nights": 3
+   },
+   {
+    "place": "Sonamarg",
+    "destination": "sonamarg",
+    "nights": 1
+   },
+   {
+    "place": "Pahalgam",
+    "destination": "pahalgam",
+    "nights": 2
+   },
+   {
+    "place": "Gulmarg",
+    "destination": "gulmarg",
+    "nights": 1
+   }
+  ],
+  "extras": [
+   "All 4 main destinations",
+   "Relaxed pace, no early starts"
+  ],
+  "itinerary": [
+   {
+    "title": "Arrive in Srinagar",
+    "text": "Airport pickup, houseboat check-in and an evening shikara ride."
+   },
+   {
+    "title": "Srinagar",
+    "text": "Mughal gardens, Hazratbal shrine and the old-city markets."
+   },
+   {
+    "title": "Srinagar to Sonamarg",
+    "text": "Drive to Sonamarg and stay overnight among the mountains."
+   },
+   {
+    "title": "Thajiwas glacier",
+    "text": "Walk or take a pony to Thajiwas glacier, then drive back to Srinagar."
+   },
+   {
+    "title": "Srinagar to Pahalgam",
+    "text": "Drive to Pahalgam via the saffron fields and the Avantipora temple ruins."
+   },
+   {
+    "title": "Pahalgam",
+    "text": "Visit Betaab Valley, Aru and Chandanwari by local taxi."
+   },
+   {
+    "title": "Pahalgam to Gulmarg",
+    "text": "A long, scenic drive to Gulmarg. Evening on the meadow."
+   },
+   {
+    "title": "Fly home",
+    "text": "Morning Gondola ride (tickets extra), then drop at Srinagar airport."
+   }
+  ],
+  "order": 3
+ },
+ {
+  "slug": "gulmarg-ski-trip",
+  "title": "Gulmarg Ski Trip",
+  "nights": 4,
+  "price": 32000,
+  "tags": [
+   "snow"
+  ],
+  "flag": "ADVENTURE",
+  "art": "ski",
+  "bestFor": "Friends & adventure lovers",
+  "bestTime": "Mid-Dec – Mar",
+  "summary": "Three proper ski days with a certified instructor on Gulmarg's famous slopes. Beginners welcome.",
+  "stops": [
+   {
+    "place": "Srinagar",
+    "destination": "srinagar",
+    "nights": 1
+   },
+   {
+    "place": "Gulmarg",
+    "destination": "gulmarg",
+    "nights": 3
+   }
+  ],
+  "extras": [
+   "3 days of ski lessons",
+   "Ski gear rental",
+   "Gondola Phase 1 & 2 tickets"
+  ],
+  "itinerary": [
+   {
+    "title": "Arrive in Srinagar",
+    "text": "Airport pickup and a relaxed evening on a houseboat."
+   },
+   {
+    "title": "To Gulmarg",
+    "text": "Drive to Gulmarg, collect your ski gear and take your first lesson."
+   },
+   {
+    "title": "Ski day",
+    "text": "A full day of lessons with a certified instructor."
+   },
+   {
+    "title": "Ski day",
+    "text": "Bigger runs, plus the Gondola to Apharwat for the views if the weather allows."
+   },
+   {
+    "title": "Fly home",
+    "text": "Drive back to Srinagar airport."
+   }
+  ],
+  "order": 4
+ },
+ {
+  "slug": "gurez-valley-explorer",
+  "title": "Gurez Valley Explorer",
+  "nights": 5,
+  "price": 26500,
+  "tags": [
+   "offbeat"
+  ],
+  "flag": "OFFBEAT",
+  "art": "gurez",
+  "bestFor": "Travellers who like quiet places",
+  "bestTime": "May – Oct",
+  "summary": "Kashmir far from the crowds — a remote river valley of wooden villages, starry nights and wide meadows.",
+  "stops": [
+   {
+    "place": "Srinagar",
+    "destination": "srinagar",
+    "nights": 2
+   },
+   {
+    "place": "Gurez",
+    "destination": "gurez",
+    "nights": 2
+   },
+   {
+    "place": "Bangus",
+    "destination": "",
+    "nights": 1
+   }
+  ],
+  "extras": [
+   "Village homestay",
+   "All permits arranged",
+   "Bonfire night"
+  ],
+  "itinerary": [
+   {
+    "title": "Arrive in Srinagar",
+    "text": "Airport pickup and houseboat check-in."
+   },
+   {
+    "title": "Srinagar to Gurez",
+    "text": "A long, scenic drive over the Razdan pass into the Gurez valley."
+   },
+   {
+    "title": "Gurez",
+    "text": "Explore wooden villages and the Kishanganga river. Bonfire at night."
+   },
+   {
+    "title": "Gurez to Bangus",
+    "text": "Drive to the wide meadows of Bangus. Overnight in a camp or guesthouse."
+   },
+   {
+    "title": "Back to Srinagar",
+    "text": "Return to Srinagar for a final evening on Dal Lake."
+   },
+   {
+    "title": "Fly home",
+    "text": "Drive to Srinagar airport."
+   }
+  ],
+  "order": 5
+ },
+ {
+  "slug": "srinagar-gulmarg-short-trip",
+  "title": "Srinagar & Gulmarg Short Trip",
+  "nights": 3,
+  "price": 14999,
+  "tags": [
+   "short",
+   "couple",
+   "family"
+  ],
+  "flag": "",
+  "art": "weekend",
+  "bestFor": "Short breaks & first visits",
+  "bestTime": "All year",
+  "summary": "The best of Srinagar plus a day in Gulmarg, for when you're short on time.",
+  "stops": [
+   {
+    "place": "Srinagar",
+    "destination": "srinagar",
+    "nights": 3
+   },
+   {
+    "place": "Gulmarg day trip",
+    "destination": "gulmarg",
+    "nights": 0
+   }
+  ],
+  "extras": [
+   "Houseboat night",
+   "Traditional Wazwan dinner"
+  ],
+  "itinerary": [
+   {
+    "title": "Arrive in Srinagar",
+    "text": "Airport pickup, houseboat check-in and a sunset shikara ride."
+   },
+   {
+    "title": "Srinagar",
+    "text": "Early-morning floating market, an old-city walk and a traditional Wazwan dinner."
+   },
+   {
+    "title": "Gulmarg day trip",
+    "text": "A day trip to Gulmarg. Gondola optional (tickets extra)."
+   },
+   {
+    "title": "Fly home",
+    "text": "Shop for saffron and pashmina, then drop at the airport."
+   }
+  ],
+  "order": 6
+ }
+]
