@@ -1,7 +1,8 @@
 import Link from "next/link";
 import Carousel from "@/components/Carousel";
 import ContactForm from "@/components/ContactForm";
-import { Arrow, MaskDefs, Mark, PeaksLine, Torn } from "@/components/Decor";
+import { Arrow, MapPhoto, MaskDefs, Mark, PeaksLine, Torn } from "@/components/Decor";
+import HeroSlideshow from "@/components/HeroSlideshow";
 import Img from "@/components/Img";
 import PackageGrid from "@/components/PackageGrid";
 import { FaqSection, Seasons } from "@/components/Sections";
@@ -11,7 +12,7 @@ import TripFinder from "@/components/TripFinder";
 import { toCard } from "@/lib/cards";
 import { getDestinations, getFaqs, getPackages, getReviews, getSettings } from "@/lib/content";
 import { inr, waLink } from "@/lib/format";
-import { photo, PH } from "@/lib/photos";
+import { photo, PH, VALLEY } from "@/lib/photos";
 import { imageUrl } from "@/sanity/image";
 
 export default async function Home() {
@@ -33,8 +34,8 @@ export default async function Home() {
       {/* HERO */}
       <section className="hero">
         <div className="hero-frame">
-          <div className="hero-img" data-depth="0.35"><Img src={photo(PH.hero, 2000)} alt="Snow-covered cabin among pine trees in Kashmir" eager /></div>
-          <Snow count={90} />
+          <HeroSlideshow />
+          <Snow count={45} />
           <div className="hero-in" data-depth="0.18" data-fade="">
             <h1>Private Kashmir<br />Journeys, Locally Crafted</h1>
             <div className="sub">Houseboats · Snow · Himalayan valleys</div>
@@ -90,9 +91,8 @@ export default async function Home() {
               <a href={waLink(s.whatsapp, "Hello Shahi Kashmir Tours! I'd like a custom Kashmir trip.")} target="_blank" rel="noopener" className="pill pill-line">Plan a custom trip <Arrow /></a>
             </div>
           </div>
-          <div className="masked reveal d1">
-            <div className="clip"><Img src={photo(PH.mask, 1400)} alt="Snowy Himalayan valley in Kashmir" speed={-0.1} /></div>
-            <div className="seal"><Mark /></div>
+          <div className="reveal d1">
+            <MapPhoto src={VALLEY} alt="Green meadows below snow-capped peaks in Kashmir"><span className="maplabel">Paradise on earth</span></MapPhoto>
           </div>
         </div>
       </section>

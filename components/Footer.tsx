@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { telLink, waLink } from "@/lib/format";
 import type { Settings } from "@/lib/types";
-import { IconFb, IconInsta, IconWa, Mark, Torn } from "./Decor";
+import { IconFb, IconInsta, IconWa, Logo, Torn } from "./Decor";
 
 export default function Footer({ s }: { s: Settings }) {
   const wa = waLink(s.whatsapp, "Hello Shahi Kashmir Tours! I'm planning a Kashmir trip.");
@@ -9,7 +9,7 @@ export default function Footer({ s }: { s: Settings }) {
     <footer className="ftr">
       <Torn />
       <div className="wrap">
-        <div className="brand"><Mark /><b>Shahi Kashmir</b><small>Tour &amp; Travels · Srinagar</small></div>
+        <div className="brand"><Logo sub="Tour & Travels · Srinagar" /></div>
         <div className="row">
           <div className="social">
             <a href="#" aria-label="Instagram"><IconInsta /></a>

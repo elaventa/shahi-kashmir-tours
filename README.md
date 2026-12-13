@@ -84,3 +84,9 @@ lib/art.ts         SVG illustrations used when no photo is uploaded
 sanity/            Sanity client, queries and schemas
 app/globals.css    all styles (colours and fonts at the top)
 ```
+
+## Photos, video and map
+
+- **Photos**: demo photos come from Unsplash (free under the Unsplash License) and are set in `lib/photos.ts` and the `photo` field of `content/*.json`. Replace them with the client's own photos — upload in Sanity, or put files in `public/images/` and reference them as `/images/your-file.jpg`.
+- **Hero video**: two Pexels clips (free under the Pexels License), defined in `VIDEO` in `lib/photos.ts` — a landscape clip for desktop and a vertical clip for phones. They are hot-linked for the demo. For production, download the files, put them in `public/video/`, and point `VIDEO` at `/video/...`, or use the client's own drone footage. The video is skipped for "reduce motion" users and on data-saver connections (the poster image shows instead).
+- **Kashmir map outline**: `lib/kashmirMap.ts` holds the outline of Jammu & Kashmir and Ladakh as on the official map of India, generated from DataMeet's Survey of India–based boundaries (github.com/datameet/maps, CC BY 2.5 India). Don't redraw it by hand — maps of India published in India must follow the official boundary.

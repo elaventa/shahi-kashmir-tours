@@ -29,6 +29,33 @@ export const PH = {
 /** Unsplash photo id → sized URL. Full URLs (e.g. from Sanity) pass through unchanged. */
 export function photo(id: string | null | undefined, w = 1200): string | null {
   if (!id) return null;
-  if (id.startsWith("http")) return id;
+  if (id.startsWith("http") || id.startsWith("/")) return id;
   return `https://images.unsplash.com/photo-${id}?w=${w}&q=72&auto=format&fit=crop`;
 }
+
+/**
+ * Hero slideshow clips from Pexels (free under the Pexels License).
+ * For production, download the files into /public/video (or a CDN) and point the URLs there,
+ * or swap in the client's own footage. Landscape clips play on wide screens, portrait clips on phones.
+ */
+const PX = "https://videos.pexels.com/video-files/";
+const PP = (path: string, w = 1600) => `https://images.pexels.com/videos/${path}?auto=compress&cs=tinysrgb&w=${w}`;
+export type Clip = { title: string; place: string; sd: string; hd: string; poster: string; credit: string };
+
+export const HERO_CLIPS: { landscape: Clip[]; portrait: Clip[] } = {
+  landscape: [
+    { title: "Winter on Dal Lake", place: "Srinagar", sd: PX + "35887174/15220921_1280_720_30fps.mp4", hd: PX + "35887174/15220922_1920_1080_30fps.mp4", poster: PP("35887174/pexels-photo-35887174.jpeg", 1920), credit: "pexels.com/video/35887174" },
+    { title: "Houseboats of Nigeen Lake", place: "Srinagar", sd: PX + "19175372/19175372-hd_1280_720_24fps.mp4", hd: PX + "19175372/19175372-hd_1920_1080_24fps.mp4", poster: PP("19175372/background-image-imad-clicks-jammu-and-kashmir-19175372.jpeg"), credit: "pexels.com/video/19175372" },
+    { title: "Chinar season", place: "Kashmir Valley", sd: PX + "34738616/14726243_1280_720_30fps.mp4", hd: PX + "34738616/14726244_1920_1080_30fps.mp4", poster: PP("34738616/pexels-photo-34738616.jpeg"), credit: "pexels.com/video/34738616" },
+    { title: "A shikara ride on Dal Lake", place: "Srinagar", sd: PX + "39173712/16668932_1280_720_30fps.mp4", hd: PX + "39173712/16668933_1920_1080_30fps.mp4", poster: PP("39173712/pexels-photo-39173712.jpeg"), credit: "pexels.com/video/39173712" },
+    { title: "Villages of the Himalaya", place: "Kashmir Valley", sd: PX + "19674205/19674205-hd_1280_720_30fps.mp4", hd: PX + "19674205/19674205-hd_1920_1080_30fps.mp4", poster: PP("19674205/colors-in-india-forest-himalaya-huts-19674205.jpeg"), credit: "pexels.com/video/19674205" },
+  ],
+  portrait: [
+    { title: "The Gondola in snow", place: "Gulmarg", sd: PX + "30172966/12938442_720_1280_30fps.mp4", hd: PX + "30172966/12938443_1080_1920_30fps.mp4", poster: PP("30172966/4k-photo-adventure-photography-forest-trek-gondola-30172966.jpeg", 1080), credit: "pexels.com/video/30172966" },
+    { title: "A shikara on Dal Lake", place: "Srinagar", sd: PX + "28427353/12379460_720_1280_30fps.mp4", hd: PX + "28427353/12379461_1080_1920_30fps.mp4", poster: PP("28427353/kashmir-28427353.jpeg", 1080), credit: "pexels.com/video/28427353" },
+    { title: "Winter mist on Dal Lake", place: "Srinagar", sd: PX + "30263360/12974295_720_1280_30fps.mp4", hd: PX + "30263360/12974296_1080_1920_30fps.mp4", poster: PP("30263360/4k-video-beautiful-lake-boat-lake-dal-30263360.jpeg", 1080), credit: "pexels.com/video/30263360" },
+  ],
+};
+
+/** The client-supplied valley photo (public/images). */
+export const VALLEY = "/images/kashmir-valley.webp";

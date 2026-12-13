@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Arrow, MaskDefs, Mark, PeaksLine } from "@/components/Decor";
-import Img from "@/components/Img";
+import { Arrow, MapPhoto, MaskDefs, PeaksLine } from "@/components/Decor";
 import PageHero from "@/components/PageHero";
 import Story from "@/components/Story";
 import { getReviews, getSettings } from "@/lib/content";
-import { photo, PH } from "@/lib/photos";
+import { photo, PH, VALLEY } from "@/lib/photos";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -32,10 +31,7 @@ export default async function AboutPage() {
             <p>We visit every hotel and houseboat we recommend, and we tell you upfront what is and isn&apos;t included — so there are no surprises.</p>
             <div className="links"><Link href="/packages" className="pill pill-teal">Our journeys <Arrow /></Link></div>
           </div>
-          <div className="masked reveal d1">
-            <div className="clip"><Img src={photo(PH.introR, 1400)} alt="Carved houseboat on Dal Lake" speed={-0.08} /></div>
-            <div className="seal"><Mark /></div>
-          </div>
+          <div className="reveal d1"><MapPhoto src={VALLEY} alt="Green meadows below snow-capped peaks in Kashmir" /></div>
         </div>
         <div className="wrap vals">
           <div className="reveal"><h3>Truly local</h3><p>Our team lives in Srinagar. We know the roads, the weather and the best places to stay in every season.</p></div>

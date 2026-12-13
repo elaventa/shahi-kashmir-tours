@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { photo, PH } from "@/lib/photos";
-import { Arrow, IconFb, IconInsta, IconWa, Mark } from "./Decor";
+import { Arrow, IconFb, IconInsta, IconWa, Logo } from "./Decor";
 
 const LINKS = [
   { href: "/", label: "Home" },
@@ -33,7 +33,7 @@ export default function Nav({ waHref, insta, fb }: { waHref: string; insta?: str
           <a href={waHref} aria-label="WhatsApp" target="_blank" rel="noopener"><IconWa /></a>
         </div>
         <Link href="/" className="brand" aria-label="Shahi Kashmir Tour & Travels — home">
-          <Mark /><b>Shahi Kashmir</b><small>Tour &amp; Travels</small>
+          <Logo />
         </Link>
         <div className="right" style={{ paddingRight: 80 }}>
           <Link href="/contact" className="pill pill-light">Plan your trip</Link>
@@ -44,6 +44,7 @@ export default function Nav({ waHref, insta, fb }: { waHref: string; insta?: str
 
       <div className={`overlay${open ? " open" : ""}`} aria-hidden={!open}>
         <nav aria-label="Main">
+          <Link href="/" className="brand ov-brand" tabIndex={open ? 0 : -1}><Logo /></Link>
           {LINKS.map((l) => <Link key={l.href} href={l.href} tabIndex={open ? 0 : -1}>{l.label}</Link>)}
           <div className="ov-foot">
             <a href={waHref} target="_blank" rel="noopener" className="pill pill-gold" tabIndex={open ? 0 : -1}>WhatsApp us <Arrow /></a>
