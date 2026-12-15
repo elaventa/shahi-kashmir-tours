@@ -18,10 +18,14 @@ export default function Footer({ s }: { s: Settings }) {
           </div>
           <nav className="links" aria-label="Footer">
             <Link href="/packages">Journeys</Link>
+            <Link href="/group-tours">Group tours</Link>
             <Link href="/destinations">Destinations</Link>
+            <Link href="/travel-guide">Travel guide</Link>
+            <Link href="/trip-essentials">Trip essentials</Link>
             <Link href="/about">About us</Link>
-            <Link href="/#faq">FAQ</Link>
             <Link href="/contact">Contact</Link>
+            <Link href="/pay-online">Pay online</Link>
+            <Link href="/my-trips">My trips</Link>
           </nav>
           <div className="contact-s">
             <a href={wa} target="_blank" rel="noopener" className="script">Say hello</a>

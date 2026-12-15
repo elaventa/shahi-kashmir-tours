@@ -41,5 +41,49 @@
    "multiplier": 1.7
   }
  ],
- "bookingNote": "No payment needed to send a request. We confirm availability and hotel names first."
+ "bookingNote": "No payment needed to send a request. We confirm availability and hotel names first.",
+ "depositPercent": 30,
+ "confirmHours": 24,
+ "welcomeOffer": "Kashmiri kahwa welcome on arrival and a 1-hour shikara ride on Dal Lake, complimentary.",
+ "priceGuarantee": "Found the same trip cheaper with a registered Kashmir operator? Send us the quote and we will match it.",
+ "trust": [
+  {
+   "title": "Registered operator",
+   "text": "Registered with the J&K Department of Tourism (reg. no. XXXX)."
+  },
+  {
+   "title": "Local Srinagar team",
+   "text": "Every trip planned by people who live here."
+  },
+  {
+   "title": "24×7 on-trip support",
+   "text": "One trip manager with you from booking to drop-off."
+  },
+  {
+   "title": "Private cab, never shared",
+   "text": "Your own car and driver for the whole trip."
+  }
+ ],
+ "bank": {
+  "accountName": "Shahi Kashmir Tour & Travels",
+  "bankName": "Bank name",
+  "accountType": "Current",
+  "accountNumber": "XXXX XXXX XXXX",
+  "ifsc": "XXXX0000000",
+  "branch": "Srinagar"
+ },
+ "upi": "shahikashmir@upi",
+ "leavingFrom": [
+  "Delhi",
+  "Mumbai",
+  "Bengaluru",
+  "Kolkata",
+  "Chennai",
+  "Hyderabad",
+  "Ahmedabad",
+  "Pune",
+  "Kochi",
+  "Jammu",
+  "Other"
+ ]
 }

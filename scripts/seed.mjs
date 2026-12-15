@@ -21,7 +21,7 @@ const block = (text) => ({ _type: "block", _key: key(), style: "normal", markDef
 
 const docs = [];
 const settings = load("settings");
-docs.push({ _id: "siteSettings", _type: "siteSettings", ...settings, tiers: settings.tiers.map((t) => ({ _key: key(), ...t })) });
+docs.push({ _id: "siteSettings", _type: "siteSettings", ...settings, tiers: settings.tiers.map((t) => ({ _key: key(), ...t })), trust: (settings.trust || []).map((t) => ({ _key: key(), ...t })) });
 
 load("destinations").forEach((d, i) => docs.push({
   _id: `destination-${d.slug}`, _type: "destination", ...d, slug: { _type: "slug", current: d.slug }, order: i + 1,
@@ -34,6 +34,19 @@ load("packages").forEach((p) => docs.push({
     ...(s.destination ? { destination: { _type: "reference", _ref: `destination-${s.destination}` } } : {}),
   })),
   itinerary: p.itinerary.map((d) => ({ _key: key(), ...d })),
+  stays: (p.stays || []).map((x) => ({ _key: key(), ...x })),
+  faqs: (p.faqs || []).map((x) => ({ _key: key(), ...x })),
+}));
+
+load("groups").forEach((g, i) => docs.push({
+  _id: `group-${g.slug}`, _type: "groupTour", ...g, slug: { _type: "slug", current: g.slug }, order: i + 1,
+  departures: g.departures.map((d) => ({ _key: key(), ...d })),
+}));
+
+load("articles").forEach((a) => docs.push({
+  _id: `article-${a.slug}`, _type: "article", title: a.title, slug: { _type: "slug", current: a.slug }, category: a.category,
+  excerpt: a.excerpt, date: a.date, readMinutes: a.readMinutes, photo: a.photo,
+  body: a.sections.flatMap((sec) => [{ ...block(sec.heading), style: "h2" }, ...sec.paragraphs.map(block)]),
 }));
 
 load("faqs").forEach((f, i) => docs.push({ _id: `faq-${i + 1}`, _type: "faq", ...f }));

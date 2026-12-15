@@ -1,11 +1,16 @@
 "use client";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { durationLabel, inr, telLink, tierPrice, waLink } from "@/lib/format";
+import { addQuote, pushRecent } from "@/lib/store";
 import type { Settings, TourPackage } from "@/lib/types";
+import SaveButton from "./SaveButton";
 
-type Props = { p: TourPackage; tiers: Settings["tiers"]; whatsapp: string; phone: string; note: string };
+type Props = { p: TourPackage; tiers: Settings["tiers"]; whatsapp: string; phone: string; note: string;
+  deposit?: number; confirmHours?: number; offer?: string; promise?: string };
 
-export default function BookingPanel({ p, tiers, whatsapp, phone, note }: Props) {
+export default function BookingPanel({ p, tiers, whatsapp, phone, note, deposit = 30, confirmHours = 24, offer, promise }: Props) {
+  useEffect(() => { pushRecent(p.slug); }, [p.slug]);
+  const [copied, setCopied] = useState(false);
   const [ad, setAd] = useState(2);
   const [ch, setCh] = useState(0);
   const [tier, setTier] = useState(tiers[0]?.name || "Standard");
@@ -31,6 +36,7 @@ export default function BookingPanel({ p, tiers, whatsapp, phone, note }: Props)
     const nice = new Date(date).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
     const msg = `Hello Shahi Kashmir Tours! I'd like to book:\n\n🏔️ ${p.title} (${durationLabel(p)})\n📅 Travel date: ${nice}\n👥 ${people}\n🏨 Hotel type: ${tier}\n💰 Website price: ${inr(pp)} per person (${inr(total)} for ${ad} adult${ad > 1 ? "s" : ""})\n\nName: ${name.trim()}\nPhone: ${tel.trim()}`;
     window.open(waLink(whatsapp, msg), "_blank");
+    addQuote(p.title, [`Travel date: ${nice}`, people, `Hotel type: ${tier}`, `${inr(pp)} per person · ${inr(total)} total`]);
     setSent(true);
     panel.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -61,7 +67,16 @@ export default function BookingPanel({ p, tiers, whatsapp, phone, note }: Props)
           <>
             <h2>Reserve your journey</h2>
             <p className="s">No payment now — we confirm everything on WhatsApp.</p>
-            <div className="from"><b>{inr(pp)}</b><small>per person · {tier}</small></div>
+            <div className="from">
+              {p.wasPrice && p.wasPrice > p.price && tier === (tiers[0]?.name || "Standard") && <s>{inr(p.wasPrice)}</s>}
+              <b>{inr(pp)}</b><small>per person · {tier}</small>
+            </div>
+            <ul className="bk-facts">
+              <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>Confirmation within {confirmHours} hours</li>
+              <li><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2" /><path d="M3 10h18" /></svg>Pay {deposit}% to confirm · {inr(total * deposit / 100)} for {ad} adult{ad > 1 ? "s" : ""}</li>
+              {p.validUntil && <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M3 10h18M8 3v4M16 3v4" /></svg>Price valid for travel until {new Date(p.validUntil).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}</li>}
+            </ul>
+            {offer && <div className="offer"><b>Complimentary</b>{offer}</div>}
             <label className={`fld${err.date ? " err" : ""}`}>
               <span>Travel date</span>
               <input type="date" min={minDate} value={date} onChange={(e) => { setDate(e.target.value); setErr({ ...err, date: false }); }} />
@@ -101,6 +116,14 @@ export default function BookingPanel({ p, tiers, whatsapp, phone, note }: Props)
               <em className="msg">Please enter a valid mobile number</em>
             </label>
             <button className="pill pill-teal pill-block" onClick={send}>Send booking request on WhatsApp</button>
+            {promise && <div className="promise"><b>Our price promise</b>{promise}</div>}
+            <div className="bk-share">
+              <SaveButton slug={p.slug} title={p.title} variant="inline" />
+              <button type="button" className="save-btn inline" onClick={async () => {
+                const url = window.location.href;
+                try { if (navigator.share) { await navigator.share({ title: p.title, url }); return; } await navigator.clipboard.writeText(url); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch {}
+              }}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5" /><circle cx="6" cy="12" r="2.5" /><circle cx="18" cy="19" r="2.5" /><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4" /></svg><span>{copied ? "Link copied" : "Share"}</span></button>
+            </div>
             <div className="assure">
               <span>{note}</span>
               <span>Free changes before you confirm</span>

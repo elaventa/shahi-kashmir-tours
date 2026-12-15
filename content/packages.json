@@ -38,35 +38,98 @@
   "itinerary": [
    {
     "title": "Arrive in Srinagar",
-    "text": "Our driver meets you at Srinagar airport. Check in to your houseboat, then enjoy a sunset shikara ride on Dal Lake."
+    "text": "Our driver meets you at Srinagar airport. Check in to your houseboat, then enjoy a sunset shikara ride on Dal Lake.",
+    "km": 14,
+    "stay": "Houseboat, Srinagar"
    },
    {
     "title": "Srinagar sightseeing",
-    "text": "Visit the Mughal gardens of Nishat and Shalimar, the view from Shankaracharya hill and the old-city markets."
+    "text": "Visit the Mughal gardens of Nishat and Shalimar, the view from Shankaracharya hill and the old-city markets.",
+    "km": 0,
+    "stay": "Houseboat, Srinagar"
    },
    {
     "title": "Sonamarg day trip",
-    "text": "Drive along the Sindh river to Sonamarg for snow play and sledging. Back to Srinagar by evening."
+    "text": "Drive along the Sindh river to Sonamarg for snow play and sledging. Back to Srinagar by evening.",
+    "km": 160,
+    "stay": "Houseboat, Srinagar"
    },
    {
     "title": "Srinagar to Gulmarg",
-    "text": "A 1.5-hour drive through snowy pine forests. The afternoon is free to enjoy the snow."
+    "text": "A 1.5-hour drive through snowy pine forests. The afternoon is free to enjoy the snow.",
+    "km": 50,
+    "stay": "Hotel, Gulmarg"
    },
    {
     "title": "Gondola & skiing",
-    "text": "Ride the Gulmarg Gondola (Phase 1 included) and take a beginner ski lesson with an instructor."
+    "text": "Ride the Gulmarg Gondola (Phase 1 included) and take a beginner ski lesson with an instructor.",
+    "km": 0,
+    "stay": "Hotel, Gulmarg"
    },
    {
     "title": "Gulmarg to Pahalgam",
-    "text": "Drive to Pahalgam, stopping at the saffron fields of Pampore on the way."
+    "text": "Drive to Pahalgam, stopping at the saffron fields of Pampore on the way.",
+    "km": 140,
+    "stay": "Hotel, Pahalgam"
    },
    {
     "title": "Fly home",
-    "text": "A morning walk by the Lidder river, then the drive to Srinagar airport."
+    "text": "A morning walk by the Lidder river, then the drive to Srinagar airport.",
+    "km": 95,
+    "stay": null
    }
   ],
   "order": 1,
-  "photo": "1680701529091-de2a12a7e4b3"
+  "photo": "1680701529091-de2a12a7e4b3",
+  "category": "Superior",
+  "months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "stays": [
+   {
+    "place": "Srinagar",
+    "nights": 3,
+    "stay": "Deluxe houseboat on Dal Lake",
+    "photo": "1780036782018-2d49f377d8b2"
+   },
+   {
+    "place": "Gulmarg",
+    "nights": 2,
+    "stay": "3★ hotel in Gulmarg or Tangmarg",
+    "photo": "1674987713181-a45990ad82db"
+   },
+   {
+    "place": "Pahalgam",
+    "nights": 1,
+    "stay": "3★ riverside hotel",
+    "photo": "1564329895729-c5bbcd512d7b"
+   }
+  ],
+  "takeaways": [
+   "Two nights in Gulmarg, so you get the snow at dawn and dusk, not just a day trip.",
+   "Gondola Phase 1 tickets and a beginner ski lesson are already included.",
+   "Your first and last stops are on Dal Lake — a houseboat stay is part of the trip.",
+   "Longest drive: Gulmarg to Pahalgam, about 140 km (4–5 hours)."
+  ],
+  "faqs": [
+   {
+    "question": "Is the Gulmarg Gondola included?",
+    "answer": "Phase 1 tickets are included in this package. Phase 2 depends on weather and availability, so we book it in Gulmarg and you pay at actual cost."
+   },
+   {
+    "question": "Will there definitely be snow?",
+    "answer": "From late December to February Gulmarg is almost always under snow. Early December and March can vary — ask us for the latest snow report before you book."
+   },
+   {
+    "question": "Can we skip Pahalgam and stay longer in Gulmarg?",
+    "answer": "Yes. Every trip is private, so we can rebuild the route. Tell us when you send your request."
+   }
+  ],
+  "wasPrice": null,
+  "validUntil": "2027-03-31"
  },
  {
   "slug": "kashmir-honeymoon-package",
@@ -106,31 +169,100 @@
   "itinerary": [
    {
     "title": "Arrive in Srinagar",
-    "text": "Airport pickup. Check in to a flower-decorated houseboat with cake and kahwa, followed by a private shikara ride at sunset."
+    "text": "Airport pickup. Check in to a flower-decorated houseboat with cake and kahwa, followed by a private shikara ride at sunset.",
+    "km": 14,
+    "stay": "Houseboat, Srinagar"
    },
    {
     "title": "Srinagar",
-    "text": "Stroll through the Mughal gardens and enjoy a photoshoot in traditional Kashmiri dress."
+    "text": "Stroll through the Mughal gardens and enjoy a photoshoot in traditional Kashmiri dress.",
+    "km": 0,
+    "stay": "Houseboat, Srinagar"
    },
    {
     "title": "Srinagar to Gulmarg",
-    "text": "Drive up to Gulmarg. The afternoon is free for the snow or a walk in the pines."
+    "text": "Drive up to Gulmarg. The afternoon is free for the snow or a walk in the pines.",
+    "km": 50,
+    "stay": "Hotel, Gulmarg"
    },
    {
     "title": "Gulmarg",
-    "text": "Ride the Gondola (tickets extra). Candle-light dinner at your hotel in the evening."
+    "text": "Ride the Gondola (tickets extra). Candle-light dinner at your hotel in the evening.",
+    "km": 0,
+    "stay": "Hotel, Gulmarg"
    },
    {
     "title": "Gulmarg to Pahalgam",
-    "text": "A scenic drive to Pahalgam and an evening walk by the river."
+    "text": "A scenic drive to Pahalgam and an evening walk by the river.",
+    "km": 140,
+    "stay": "Resort, Pahalgam"
    },
    {
     "title": "Fly home",
-    "text": "Visit Betaab Valley in the morning, then drive to Srinagar airport."
+    "text": "Visit Betaab Valley in the morning, then drive to Srinagar airport.",
+    "km": 95,
+    "stay": null
    }
   ],
   "order": 2,
-  "photo": "1616190424298-30f6c2b31b29"
+  "photo": "1616190424298-30f6c2b31b29",
+  "category": "Luxury",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "stays": [
+   {
+    "place": "Srinagar",
+    "nights": 2,
+    "stay": "Premium houseboat, flower-decorated room",
+    "photo": "1595815771614-ade9d652a65d"
+   },
+   {
+    "place": "Gulmarg",
+    "nights": 2,
+    "stay": "Boutique hotel with mountain view",
+    "photo": "1584732200355-486a95263014"
+   },
+   {
+    "place": "Pahalgam",
+    "nights": 1,
+    "stay": "Riverside resort",
+    "photo": "1564329895729-c5bbcd512d7b"
+   }
+  ],
+  "takeaways": [
+   "Flower-decorated houseboat, honeymoon cake and a candle-light dinner are included.",
+   "Private shikara at sunset on your first evening.",
+   "Slow pace — no early starts, plenty of time for the two of you.",
+   "Room upgrades requested at every stay (subject to availability)."
+  ],
+  "faqs": [
+   {
+    "question": "Which month is best for a honeymoon?",
+    "answer": "Any month works. December–February for snow, March–May for tulips and blossom, June–August for green meadows, and October–November for golden chinars."
+   },
+   {
+    "question": "Can we stay in better hotels?",
+    "answer": "Yes — choose Deluxe or Premium in the booking box to see the price, or ask us for specific hotels."
+   },
+   {
+    "question": "Is the photoshoot with a professional photographer?",
+    "answer": "It is a fun photoshoot in traditional Kashmiri dress on the lake. A professional photographer can be arranged at extra cost."
+   }
+  ],
+  "wasPrice": null,
+  "validUntil": "2027-03-31"
  },
  {
   "slug": "complete-kashmir-tour",
@@ -174,39 +306,115 @@
   "itinerary": [
    {
     "title": "Arrive in Srinagar",
-    "text": "Airport pickup, houseboat check-in and an evening shikara ride."
+    "text": "Airport pickup, houseboat check-in and an evening shikara ride.",
+    "km": 14,
+    "stay": "Houseboat, Srinagar"
    },
    {
     "title": "Srinagar",
-    "text": "Mughal gardens, Hazratbal shrine and the old-city markets."
+    "text": "Mughal gardens, Hazratbal shrine and the old-city markets.",
+    "km": 0,
+    "stay": "Hotel, Srinagar"
    },
    {
     "title": "Srinagar to Sonamarg",
-    "text": "Drive to Sonamarg and stay overnight among the mountains."
+    "text": "Drive to Sonamarg and stay overnight among the mountains.",
+    "km": 80,
+    "stay": "Hotel, Sonamarg"
    },
    {
     "title": "Thajiwas glacier",
-    "text": "Walk or take a pony to Thajiwas glacier, then drive back to Srinagar."
+    "text": "Walk or take a pony to Thajiwas glacier, then drive back to Srinagar.",
+    "km": 80,
+    "stay": "Hotel, Srinagar"
    },
    {
     "title": "Srinagar to Pahalgam",
-    "text": "Drive to Pahalgam via the saffron fields and the Avantipora temple ruins."
+    "text": "Drive to Pahalgam via the saffron fields and the Avantipora temple ruins.",
+    "km": 95,
+    "stay": "Hotel, Pahalgam"
    },
    {
     "title": "Pahalgam",
-    "text": "Visit Betaab Valley, Aru and Chandanwari by local taxi."
+    "text": "Visit Betaab Valley, Aru and Chandanwari by local taxi.",
+    "km": 0,
+    "stay": "Hotel, Pahalgam"
    },
    {
     "title": "Pahalgam to Gulmarg",
-    "text": "A long, scenic drive to Gulmarg. Evening on the meadow."
+    "text": "A long, scenic drive to Gulmarg. Evening on the meadow.",
+    "km": 145,
+    "stay": "Hotel, Gulmarg"
    },
    {
     "title": "Fly home",
-    "text": "Morning Gondola ride (tickets extra), then drop at Srinagar airport."
+    "text": "Morning Gondola ride (tickets extra), then drop at Srinagar airport.",
+    "km": 50,
+    "stay": null
    }
   ],
   "order": 3,
-  "photo": "1623996243194-fd281057d568"
+  "photo": "1623996243194-fd281057d568",
+  "category": "Superior",
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "stays": [
+   {
+    "place": "Srinagar",
+    "nights": 3,
+    "stay": "Deluxe houseboat + 3★ hotel",
+    "photo": "1780036782018-2d49f377d8b2"
+   },
+   {
+    "place": "Sonamarg",
+    "nights": 1,
+    "stay": "Hotel in Sonamarg",
+    "photo": "1643449415644-ba803f1cd03d"
+   },
+   {
+    "place": "Pahalgam",
+    "nights": 2,
+    "stay": "3★ riverside hotel",
+    "photo": "1564329895729-c5bbcd512d7b"
+   },
+   {
+    "place": "Gulmarg",
+    "nights": 1,
+    "stay": "3★ hotel in Gulmarg",
+    "photo": "1584732200355-486a95263014"
+   }
+  ],
+  "takeaways": [
+   "All four classic destinations in one trip: Srinagar, Sonamarg, Pahalgam and Gulmarg.",
+   "A night in each valley, so you see them early and late, without the crowds.",
+   "Relaxed pace — good for families with children or older parents.",
+   "Longest drive: Pahalgam to Gulmarg, about 145 km."
+  ],
+  "faqs": [
+   {
+    "question": "Is this trip too tiring for elderly parents?",
+    "answer": "The pace is relaxed and most drives are 2–3 hours. Let us know about any mobility needs and we will plan stays and stops around them."
+   },
+   {
+    "question": "Are pony rides included?",
+    "answer": "No. Pony rides and the local union taxis at Pahalgam and Sonamarg are paid on the spot at government-fixed rates. We tell you the current rates before you go."
+   },
+   {
+    "question": "Can we add Doodhpathri?",
+    "answer": "Yes, as a day trip from Srinagar. It adds one day to the trip."
+   }
+  ],
+  "wasPrice": null,
+  "validUntil": "2027-03-31"
  },
  {
   "slug": "gulmarg-ski-trip",
@@ -241,27 +449,80 @@
   "itinerary": [
    {
     "title": "Arrive in Srinagar",
-    "text": "Airport pickup and a relaxed evening on a houseboat."
+    "text": "Airport pickup and a relaxed evening on a houseboat.",
+    "km": 14,
+    "stay": "Houseboat, Srinagar"
    },
    {
     "title": "To Gulmarg",
-    "text": "Drive to Gulmarg, collect your ski gear and take your first lesson."
+    "text": "Drive to Gulmarg, collect your ski gear and take your first lesson.",
+    "km": 50,
+    "stay": "Hotel, Gulmarg"
    },
    {
     "title": "Ski day",
-    "text": "A full day of lessons with a certified instructor."
+    "text": "A full day of lessons with a certified instructor.",
+    "km": 0,
+    "stay": "Hotel, Gulmarg"
    },
    {
     "title": "Ski day",
-    "text": "Bigger runs, plus the Gondola to Apharwat for the views if the weather allows."
+    "text": "Bigger runs, plus the Gondola to Apharwat for the views if the weather allows.",
+    "km": 0,
+    "stay": "Hotel, Gulmarg"
    },
    {
     "title": "Fly home",
-    "text": "Drive back to Srinagar airport."
+    "text": "Drive back to Srinagar airport.",
+    "km": 64,
+    "stay": null
    }
   ],
   "order": 4,
-  "photo": "1651509094074-e8acaeb84d8f"
+  "photo": "1651509094074-e8acaeb84d8f",
+  "category": "Superior",
+  "months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "stays": [
+   {
+    "place": "Srinagar",
+    "nights": 1,
+    "stay": "Deluxe houseboat on Dal Lake",
+    "photo": "1780036782018-2d49f377d8b2"
+   },
+   {
+    "place": "Gulmarg",
+    "nights": 3,
+    "stay": "Ski-friendly hotel near the Gondola",
+    "photo": "1674987713181-a45990ad82db"
+   }
+  ],
+  "takeaways": [
+   "Three ski days with a certified instructor — beginners welcome.",
+   "Ski gear rental and Gondola Phase 1 & 2 tickets are included.",
+   "Hotel close to the Gondola, so no long morning transfers.",
+   "Best snow: mid-December to early March."
+  ],
+  "faqs": [
+   {
+    "question": "I have never skied. Is this trip for me?",
+    "answer": "Yes. Day one is on the gentle beginner slopes with your instructor; by day three most guests are confident on easy runs."
+   },
+   {
+    "question": "Can non-skiers join?",
+    "answer": "Yes — non-skiing partners can enjoy the Gondola, snow walks and sledging. Ask us for a non-skier price."
+   },
+   {
+    "question": "What should I wear?",
+    "answer": "Thermal layers, a waterproof jacket and trousers, gloves and goggles. Ski boots and skis are part of the rental."
+   }
+  ],
+  "wasPrice": null,
+  "validUntil": "2027-03-31"
  },
  {
   "slug": "gurez-valley-explorer",
@@ -301,31 +562,94 @@
   "itinerary": [
    {
     "title": "Arrive in Srinagar",
-    "text": "Airport pickup and houseboat check-in."
+    "text": "Airport pickup and houseboat check-in.",
+    "km": 14,
+    "stay": "Houseboat, Srinagar"
    },
    {
     "title": "Srinagar to Gurez",
-    "text": "A long, scenic drive over the Razdan pass into the Gurez valley."
+    "text": "A long, scenic drive over the Razdan pass into the Gurez valley.",
+    "km": 125,
+    "stay": "Homestay, Gurez"
    },
    {
     "title": "Gurez",
-    "text": "Explore wooden villages and the Kishanganga river. Bonfire at night."
+    "text": "Explore wooden villages and the Kishanganga river. Bonfire at night.",
+    "km": 0,
+    "stay": "Homestay, Gurez"
    },
    {
     "title": "Gurez to Bangus",
-    "text": "Drive to the wide meadows of Bangus. Overnight in a camp or guesthouse."
+    "text": "Drive to the wide meadows of Bangus. Overnight in a camp or guesthouse.",
+    "km": 180,
+    "stay": "Camp, Bangus"
    },
    {
     "title": "Back to Srinagar",
-    "text": "Return to Srinagar for a final evening on Dal Lake."
+    "text": "Return to Srinagar for a final evening on Dal Lake.",
+    "km": 140,
+    "stay": "Houseboat, Srinagar"
    },
    {
     "title": "Fly home",
-    "text": "Drive to Srinagar airport."
+    "text": "Drive to Srinagar airport.",
+    "km": 14,
+    "stay": null
    }
   ],
   "order": 5,
-  "photo": "1561287437-c69a30664793"
+  "photo": "1561287437-c69a30664793",
+  "category": "Standard",
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "stays": [
+   {
+    "place": "Srinagar",
+    "nights": 2,
+    "stay": "Deluxe houseboat on Dal Lake",
+    "photo": "1780036782018-2d49f377d8b2"
+   },
+   {
+    "place": "Gurez",
+    "nights": 2,
+    "stay": "Village homestay / guesthouse",
+    "photo": "1561287437-c69a30664793"
+   },
+   {
+    "place": "Bangus",
+    "nights": 1,
+    "stay": "Camp or guesthouse",
+    "photo": "1598091383021-15ddea10925d"
+   }
+  ],
+  "takeaways": [
+   "Kashmir far from the crowds — wooden villages, the Kishanganga river and starry nights.",
+   "All permits are arranged for you.",
+   "Simple, comfortable homestays rather than hotels.",
+   "Open roughly May to October; the Razdan pass closes in winter."
+  ],
+  "faqs": [
+   {
+    "question": "Do I need a permit for Gurez?",
+    "answer": "Yes, visitors need a permit. We arrange it for you — just send us ID copies for every traveller in advance."
+   },
+   {
+    "question": "Is there mobile signal in Gurez?",
+    "answer": "Coverage is limited. Expect to be mostly offline for two days, and download anything you need before leaving Srinagar."
+   },
+   {
+    "question": "Is the road safe?",
+    "answer": "The road over the Razdan pass is mountainous but well used in season. Our drivers know the route well, and we only run the trip when the pass is open."
+   }
+  ],
+  "wasPrice": null,
+  "validUntil": "2027-03-31"
  },
  {
   "slug": "srinagar-gulmarg-short-trip",
@@ -361,22 +685,395 @@
   "itinerary": [
    {
     "title": "Arrive in Srinagar",
-    "text": "Airport pickup, houseboat check-in and a sunset shikara ride."
+    "text": "Airport pickup, houseboat check-in and a sunset shikara ride.",
+    "km": 14,
+    "stay": "Houseboat, Srinagar"
    },
    {
     "title": "Srinagar",
-    "text": "Early-morning floating market, an old-city walk and a traditional Wazwan dinner."
+    "text": "Early-morning floating market, an old-city walk and a traditional Wazwan dinner.",
+    "km": 0,
+    "stay": "Hotel, Srinagar"
    },
    {
     "title": "Gulmarg day trip",
-    "text": "A day trip to Gulmarg. Gondola optional (tickets extra)."
+    "text": "A day trip to Gulmarg. Gondola optional (tickets extra).",
+    "km": 100,
+    "stay": "Hotel, Srinagar"
    },
    {
     "title": "Fly home",
-    "text": "Shop for saffron and pashmina, then drop at the airport."
+    "text": "Shop for saffron and pashmina, then drop at the airport.",
+    "km": 14,
+    "stay": null
    }
   ],
   "order": 6,
-  "photo": "1715457573748-8e8a70b2c1be"
+  "photo": "1715457573748-8e8a70b2c1be",
+  "category": "Standard",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "stays": [
+   {
+    "place": "Srinagar",
+    "nights": 3,
+    "stay": "Deluxe houseboat + 3★ hotel",
+    "photo": "1595815771614-ade9d652a65d"
+   }
+  ],
+  "takeaways": [
+   "The best of Srinagar and a full day in Gulmarg, in just 4 days.",
+   "One base for the whole trip — no packing and unpacking.",
+   "A night on a houseboat and a traditional Wazwan dinner are included.",
+   "Ideal for a long weekend or a first visit."
+  ],
+  "faqs": [
+   {
+    "question": "Can we stay overnight in Gulmarg instead of a day trip?",
+    "answer": "Yes — we can swap one Srinagar night for Gulmarg. The price changes slightly; ask us for a quote."
+   },
+   {
+    "question": "Is the Gondola included?",
+    "answer": "No, Gondola tickets are extra on this trip. We help you book them."
+   },
+   {
+    "question": "Is this good for a family with small children?",
+    "answer": "Yes. Drives are short and you stay in one place, which makes it easy with children."
+   }
+  ],
+  "wasPrice": null,
+  "validUntil": "2027-03-31"
+ },
+ {
+  "slug": "kashmir-budget-getaway",
+  "title": "Kashmir Budget Getaway",
+  "nights": 2,
+  "price": 9999,
+  "tags": [
+   "short",
+   "family",
+   "couple"
+  ],
+  "flag": "",
+  "art": "weekend",
+  "photo": "1607618064912-0559228f8006",
+  "bestFor": "First visits on a budget",
+  "bestTime": "All year",
+  "summary": "Two nights in Srinagar with a day in Gulmarg — the easiest, most affordable way to see Kashmir.",
+  "stops": [
+   {
+    "place": "Srinagar",
+    "destination": "srinagar",
+    "nights": 2
+   },
+   {
+    "place": "Gulmarg day trip",
+    "destination": "gulmarg",
+    "nights": 0
+   }
+  ],
+  "extras": [
+   "Houseboat night"
+  ],
+  "category": "Standard",
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "stays": [
+   {
+    "place": "Srinagar",
+    "nights": 2,
+    "stay": "Deluxe houseboat + 3★ hotel",
+    "photo": "1595815771614-ade9d652a65d"
+   }
+  ],
+  "itinerary": [
+   {
+    "title": "Arrive in Srinagar",
+    "text": "Airport pickup, houseboat check-in and a sunset shikara ride on Dal Lake.",
+    "km": 14,
+    "stay": "Houseboat, Srinagar"
+   },
+   {
+    "title": "Gulmarg day trip",
+    "text": "A full day in Gulmarg — snow in winter, meadows in summer. Gondola optional (tickets extra).",
+    "km": 100,
+    "stay": "Hotel, Srinagar"
+   },
+   {
+    "title": "Gardens & departure",
+    "text": "Morning at the Mughal gardens, then drop at Srinagar airport.",
+    "km": 20,
+    "stay": null
+   }
+  ],
+  "takeaways": [
+   "Our most affordable trip, with the same private cab and local team.",
+   "Includes a night on a Dal Lake houseboat.",
+   "Gulmarg as a full day trip from Srinagar.",
+   "Easy to extend by a night or two."
+  ],
+  "faqs": [
+   {
+    "question": "Why is this trip cheaper?",
+    "answer": "It is shorter and uses one base in Srinagar. Hotels, cab and service are the same standard as our other trips."
+   },
+   {
+    "question": "Can we add Pahalgam?",
+    "answer": "Yes — adding one night in Pahalgam turns it into a 3-night trip. Ask us for a quote."
+   }
+  ],
+  "wasPrice": null,
+  "validUntil": "2027-03-31",
+  "order": 7
+ },
+ {
+  "slug": "kashmir-family-holiday",
+  "title": "Kashmir Family Holiday",
+  "nights": 5,
+  "price": 21999,
+  "tags": [
+   "family"
+  ],
+  "flag": "FOR FAMILIES",
+  "art": "valley",
+  "photo": "1564329895729-c5bbcd512d7b",
+  "bestFor": "Families with children",
+  "bestTime": "Mar – Nov",
+  "summary": "Lakes, meadows and pony rides at an easy pace, with short drives and family-friendly stays.",
+  "stops": [
+   {
+    "place": "Srinagar",
+    "destination": "srinagar",
+    "nights": 2
+   },
+   {
+    "place": "Gulmarg",
+    "destination": "gulmarg",
+    "nights": 1
+   },
+   {
+    "place": "Pahalgam",
+    "destination": "pahalgam",
+    "nights": 2
+   }
+  ],
+  "extras": [
+   "Family rooms or connecting rooms",
+   "Kids-friendly meals on request"
+  ],
+  "category": "Superior",
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "stays": [
+   {
+    "place": "Srinagar",
+    "nights": 2,
+    "stay": "Family room on a deluxe houseboat",
+    "photo": "1780036782018-2d49f377d8b2"
+   },
+   {
+    "place": "Gulmarg",
+    "nights": 1,
+    "stay": "3★ hotel in Gulmarg",
+    "photo": "1584732200355-486a95263014"
+   },
+   {
+    "place": "Pahalgam",
+    "nights": 2,
+    "stay": "Riverside hotel with lawn",
+    "photo": "1564329895729-c5bbcd512d7b"
+   }
+  ],
+  "itinerary": [
+   {
+    "title": "Arrive in Srinagar",
+    "text": "Airport pickup and houseboat check-in. Evening shikara ride — children love spotting the floating market boats.",
+    "km": 14,
+    "stay": "Houseboat, Srinagar"
+   },
+   {
+    "title": "Srinagar",
+    "text": "Mughal gardens with plenty of space to run around, then a gentle walk by the lake.",
+    "km": 0,
+    "stay": "Houseboat, Srinagar"
+   },
+   {
+    "title": "Srinagar to Gulmarg",
+    "text": "Drive to Gulmarg. Afternoon pony ride or snow play, depending on the season.",
+    "km": 50,
+    "stay": "Hotel, Gulmarg"
+   },
+   {
+    "title": "Gulmarg to Pahalgam",
+    "text": "Scenic drive via the saffron fields to Pahalgam.",
+    "km": 140,
+    "stay": "Hotel, Pahalgam"
+   },
+   {
+    "title": "Pahalgam valleys",
+    "text": "Betaab Valley and Aru by local taxi, with picnic stops by the river.",
+    "km": 0,
+    "stay": "Hotel, Pahalgam"
+   },
+   {
+    "title": "Fly home",
+    "text": "Drive back to Srinagar airport.",
+    "km": 95,
+    "stay": null
+   }
+  ],
+  "takeaways": [
+   "Two nights in Pahalgam — the most relaxing valley for children.",
+   "Family or connecting rooms requested at every stay.",
+   "Short drives with planned breaks.",
+   "Child seats available on request."
+  ],
+  "faqs": [
+   {
+    "question": "How are children priced?",
+    "answer": "Children under 5 usually stay free; ages 5–11 are charged a reduced rate. We confirm the exact price in your quote."
+   },
+   {
+    "question": "Can you provide a child seat?",
+    "answer": "Yes, on request. Please tell us the child’s age when you book."
+   }
+  ],
+  "wasPrice": null,
+  "validUntil": "2027-03-31",
+  "order": 8
+ },
+ {
+  "slug": "tulip-season-special",
+  "title": "Tulip Season Special",
+  "nights": 4,
+  "price": 19999,
+  "tags": [
+   "couple",
+   "family"
+  ],
+  "flag": "SPRING ONLY",
+  "art": "valley",
+  "photo": "1728060362537-200ec1e96837",
+  "bestFor": "Spring travellers & photographers",
+  "bestTime": "Late Mar – Apr",
+  "summary": "Time your trip with the Tulip Garden in bloom, plus almond blossom, Mughal gardens and a night in Pahalgam.",
+  "stops": [
+   {
+    "place": "Srinagar",
+    "destination": "srinagar",
+    "nights": 3
+   },
+   {
+    "place": "Pahalgam",
+    "destination": "pahalgam",
+    "nights": 1
+   }
+  ],
+  "extras": [
+   "Tulip Garden entry tickets"
+  ],
+  "category": "Superior",
+  "months": [
+   3,
+   4
+  ],
+  "stays": [
+   {
+    "place": "Srinagar",
+    "nights": 3,
+    "stay": "Deluxe houseboat + 3★ hotel",
+    "photo": "1780036782018-2d49f377d8b2"
+   },
+   {
+    "place": "Pahalgam",
+    "nights": 1,
+    "stay": "3★ riverside hotel",
+    "photo": "1564329895729-c5bbcd512d7b"
+   }
+  ],
+  "itinerary": [
+   {
+    "title": "Arrive in Srinagar",
+    "text": "Airport pickup, houseboat check-in and an evening shikara ride.",
+    "km": 14,
+    "stay": "Houseboat, Srinagar"
+   },
+   {
+    "title": "Tulip Garden",
+    "text": "Morning at the Tulip Garden below the Zabarwan hills, then Nishat and Shalimar gardens.",
+    "km": 0,
+    "stay": "Hotel, Srinagar"
+   },
+   {
+    "title": "Srinagar to Pahalgam",
+    "text": "Drive through orchards in blossom to Pahalgam.",
+    "km": 95,
+    "stay": "Hotel, Pahalgam"
+   },
+   {
+    "title": "Back to Srinagar",
+    "text": "Betaab Valley in the morning, then back to Srinagar.",
+    "km": 95,
+    "stay": "Hotel, Srinagar"
+   },
+   {
+    "title": "Fly home",
+    "text": "Old-city walk and airport drop.",
+    "km": 14,
+    "stay": null
+   }
+  ],
+  "takeaways": [
+   "Timed for the Tulip Garden, which blooms for only a few weeks each spring.",
+   "Tulip Garden tickets included.",
+   "Almond and apple blossom across the valley.",
+   "Bloom dates vary each year — we confirm them before you book."
+  ],
+  "faqs": [
+   {
+    "question": "When exactly do the tulips bloom?",
+    "answer": "Usually from late March to mid-April, but it changes with the weather each year. We share the latest bloom update before you confirm."
+   },
+   {
+    "question": "Is it cold in spring?",
+    "answer": "Days are mild and nights are cool. Bring a warm layer and a light rain jacket."
+   }
+  ],
+  "wasPrice": null,
+  "validUntil": "2027-04-30",
+  "order": 9
  }
 ]

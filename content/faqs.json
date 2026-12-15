@@ -38,5 +38,35 @@
   "question": "What should I pack for winter?",
   "answer": "Thermal innerwear, a heavy jacket, waterproof boots, gloves, a woollen cap and sunglasses. Snow boots and long coats can also be rented in Gulmarg.",
   "order": 8
+ },
+ {
+  "question": "Is Kashmir safe for tourists?",
+  "answer": "Kashmir welcomes many visitors every year, and the main tourist areas — Srinagar, Gulmarg, Pahalgam and Sonamarg — are busy with travellers. Our local team keeps an eye on conditions every day and will always tell you honestly if anything changes before or during your trip.",
+  "order": 9
+ },
+ {
+  "question": "Which month is best for snowfall?",
+  "answer": "January and February are the most reliable months for snow. Late December and early March can also be snowy, especially in Gulmarg.",
+  "order": 10
+ },
+ {
+  "question": "When can I see the tulips?",
+  "answer": "The Tulip Garden in Srinagar usually blooms from late March to mid-April. Exact dates change each year; we share the latest update before you book.",
+  "order": 11
+ },
+ {
+  "question": "Do I have to share my cab?",
+  "answer": "No. Every package includes a private car and driver just for your group, for the whole trip.",
+  "order": 12
+ },
+ {
+  "question": "Can I pay online to book?",
+  "answer": "Yes. Once we confirm your trip in writing, you can pay the advance by bank transfer or UPI — see the Pay Online page. Never pay before you receive a written confirmation from us.",
+  "order": 13
+ },
+ {
+  "question": "How do I check the status of my booking?",
+  "answer": "Your trip manager keeps you updated on WhatsApp from booking to drop-off. You can also see the trips you saved and the quotes you requested under “My trips” on this website.",
+  "order": 14
  }
 ]

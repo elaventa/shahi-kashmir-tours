@@ -90,3 +90,22 @@ app/globals.css    all styles (colours and fonts at the top)
 - **Photos**: demo photos come from Unsplash (free under the Unsplash License) and are set in `lib/photos.ts` and the `photo` field of `content/*.json`. Replace them with the client's own photos — upload in Sanity, or put files in `public/images/` and reference them as `/images/your-file.jpg`.
 - **Hero video**: two Pexels clips (free under the Pexels License), defined in `VIDEO` in `lib/photos.ts` — a landscape clip for desktop and a vertical clip for phones. They are hot-linked for the demo. For production, download the files, put them in `public/video/`, and point `VIDEO` at `/video/...`, or use the client's own drone footage. The video is skipped for "reduce motion" users and on data-saver connections (the poster image shows instead).
 - **Kashmir map outline**: `lib/kashmirMap.ts` holds the outline of Jammu & Kashmir and Ladakh as on the official map of India, generated from DataMeet's Survey of India–based boundaries (github.com/datameet/maps, CC BY 2.5 India). Don't redraw it by hand — maps of India published in India must follow the official boundary.
+
+## Booking & planning features
+
+| Feature | Where | Edit in |
+|---|---|---|
+| Free-quote planner (destination, leaving from, fixed/flexible date, days, travellers → WhatsApp) | Home, under the hero | `settings.leavingFrom` |
+| Journeys browser — type tabs, filters (length, budget, destinations, month) with live counts, sort, pagination, shareable URLs, mobile filter drawer | `/packages` | package `tags`, `months`, `price`, `stops` |
+| Package page — key takeaways, itinerary at a glance with km, where you stay (per night), day table, package FAQs (Google FAQ markup), price box (valid-until, 24h confirmation, deposit), complimentary offer, price promise, save & share, help card, recently viewed | `/packages/[slug]` | package `takeaways`, `stays`, `itinerary.km/stay`, `faqs`, `validUntil`, `wasPrice`; settings `depositPercent`, `confirmHours`, `welcomeOffer`, `priceGuarantee` |
+| Group tours with fixed departures and seats left | `/group-tours` | `content/groups.json` / Sanity "Group tours" |
+| Travel guide (6 articles) | `/travel-guide` | `content/articles.json` / Sanity "Travel guide" |
+| My trip essentials | `/trip-essentials` | `content/essentials.json` |
+| Pay online (bank + UPI) | `/pay-online` | settings `bank`, `upi` |
+| My trips — saved journeys (♥), quote requests, recently viewed. Stored only in the visitor's browser | `/my-trips` | — |
+| Why travel with us + trust badges, 14 FAQs with Google FAQ markup | Home | settings `trust`, FAQs |
+
+**Must be replaced with the client's real information before launch:** bank details, UPI ID, registration number,
+group-tour dates and seats left (keep "seats left" accurate — it is shown to customers), package prices and
+"valid until" dates, the price-promise wording (only if the client will honour it), and the deposit %.
+`wasPrice` (struck-through price) is empty on purpose: only fill it for a genuine reduction.

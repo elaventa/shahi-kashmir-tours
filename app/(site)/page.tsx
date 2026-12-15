@@ -4,19 +4,20 @@ import ContactForm from "@/components/ContactForm";
 import { Arrow, MapPhoto, MaskDefs, Mark, PeaksLine, Torn } from "@/components/Decor";
 import HeroFilm from "@/components/HeroFilm";
 import Img from "@/components/Img";
-import PackageGrid from "@/components/PackageGrid";
-import { FaqSection, Seasons } from "@/components/Sections";
+import PackageCard from "@/components/PackageCard";
+import QuotePlanner from "@/components/QuotePlanner";
+import { FaqSection, Guides, Seasons, WhyUs } from "@/components/Sections";
 import Snow from "@/components/Snow";
 import Story from "@/components/Story";
 import TripFinder from "@/components/TripFinder";
 import { toCard } from "@/lib/cards";
-import { getDestinations, getFaqs, getPackages, getReviews, getSettings } from "@/lib/content";
+import { getArticles, getDestinations, getFaqs, getPackages, getReviews, getSettings } from "@/lib/content";
 import { inr, waLink } from "@/lib/format";
 import { photo, PH, VALLEY } from "@/lib/photos";
 import { imageUrl } from "@/sanity/image";
 
 export default async function Home() {
-  const [s, pkgs, dests, faqs, reviews] = await Promise.all([getSettings(), getPackages(), getDestinations(), getFaqs(), getReviews()]);
+  const [s, pkgs, dests, faqs, reviews, articles] = await Promise.all([getSettings(), getPackages(), getDestinations(), getFaqs(), getReviews(), getArticles()]);
   const cards = pkgs.map(toCard);
   const from = Math.min(...pkgs.map((p) => p.price));
   const wa = waLink(s.whatsapp, "Hello Shahi Kashmir Tours! I'm planning a Kashmir trip.");
@@ -44,6 +45,8 @@ export default async function Home() {
           <span className="scroll-cue" aria-hidden="true" />
         </div>
       </section>
+
+      <QuotePlanner whatsapp={s.whatsapp} destinations={dests.map((d) => ({ slug: d.slug, name: d.name }))} cities={s.leavingFrom || []} />
 
       {/* INTRO */}
       <section className="sec">
@@ -100,11 +103,15 @@ export default async function Home() {
       {/* JOURNEYS */}
       <section className="sec" id="journeys" style={{ paddingTop: 0 }}>
         <div className="wrap">
-          <PackageGrid packages={cards} heading={
+          <div className="jhead">
             <div className="reveal">
               <div className="caps sm gold">Our journeys</div>
               <h2 className="display md" style={{ marginTop: ".8rem" }}>Choose your Kashmir</h2>
-            </div>} />
+            </div>
+            <Link href="/packages" className="tlink reveal">See all {pkgs.length} journeys <Arrow /></Link>
+          </div>
+          <div className="jgrid">{cards.slice(0, 6).map((p, i) => <PackageCard key={p.slug} p={p} delay={i % 3} />)}</div>
+          <div className="best-links"><Link href="/packages" className="pill pill-teal">Browse &amp; filter all journeys <Arrow /></Link></div>
           <div className="custom-note reveal">
             <span className="script">Something different in mind?</span>
             <a href={waLink(s.whatsapp, "Hello Shahi Kashmir Tours! I'd like a custom Kashmir trip.")} target="_blank" rel="noopener" className="tlink">Design a custom trip <Arrow /></a>
@@ -129,6 +136,8 @@ export default async function Home() {
           </div>
         </div>
       </section>
+
+      <WhyUs trust={s.trust} />
 
       {/* BEST OF KASHMIR */}
       <section className="sec">
@@ -161,6 +170,8 @@ export default async function Home() {
         </div>
       </section>
 
+      <Guides articles={articles.slice(0, 3).map((a) => ({ slug: a.slug, title: a.title, category: a.category, excerpt: a.excerpt, readMinutes: a.readMinutes, img: imageUrl(a.image, 800) || photo(a.photo, 800) }))} />
+
       {/* CTA */}
       <section className="cta">
         <Img src={photo(PH.cta, 2000)} alt="Snowy road through pine forest" speed={-0.14} />
@@ -184,7 +195,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <FaqSection faqs={faqs} limit={6} />
+      <FaqSection faqs={faqs} limit={8} schema />
     </>
   );
 }

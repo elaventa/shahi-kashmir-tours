@@ -1,0 +1,70 @@
+[
+ {
+  "slug": "kashmir-snow-group-tour",
+  "title": "Kashmir Snow Group Tour",
+  "nights": 5,
+  "price": 21500,
+  "photo": "1680701529091-de2a12a7e4b3",
+  "summary": "Join a small group of fellow travellers for Gulmarg snow, a Dal Lake houseboat and Pahalgam — with a trip leader from our team.",
+  "route": [
+   "Srinagar",
+   "Gulmarg",
+   "Pahalgam"
+  ],
+  "groupSize": 16,
+  "includes": [
+   "Twin-sharing rooms and houseboat",
+   "Breakfast & dinner",
+   "Tempo Traveller with driver",
+   "Trip leader from our team",
+   "Gondola Phase 1 tickets",
+   "Shikara ride"
+  ],
+  "departures": [
+   {
+    "date": "2027-01-10",
+    "seatsLeft": 9
+   },
+   {
+    "date": "2027-01-24",
+    "seatsLeft": 12
+   },
+   {
+    "date": "2027-02-07",
+    "seatsLeft": 16
+   }
+  ]
+ },
+ {
+  "slug": "kashmir-spring-group-tour",
+  "title": "Kashmir Spring & Tulips Group Tour",
+  "nights": 5,
+  "price": 19500,
+  "photo": "1715933787517-6082995e0d07",
+  "summary": "Tulip season with a small group: the Tulip Garden, blossom in the orchards, Pahalgam and Sonamarg.",
+  "route": [
+   "Srinagar",
+   "Sonamarg",
+   "Pahalgam"
+  ],
+  "groupSize": 16,
+  "includes": [
+   "Twin-sharing rooms and houseboat",
+   "Breakfast & dinner",
+   "Tempo Traveller with driver",
+   "Trip leader from our team",
+   "Tulip Garden tickets",
+   "Shikara ride"
+  ],
+  "departures": [
+   {
+    "date": "2027-03-28",
+    "seatsLeft": 14
+   },
+   {
+    "date": "2027-04-04",
+    "seatsLeft": 16
+   }
+  ]
+ }
+]

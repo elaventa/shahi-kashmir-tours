@@ -24,6 +24,17 @@ export const siteSettings = defineType({
       ] })],
     }),
     defineField({ name: "bookingNote", title: "Note under booking button", type: "string" }),
+    defineField({ name: "depositPercent", title: "Advance to confirm (%)", type: "number" }),
+    defineField({ name: "confirmHours", title: "Confirmation time (hours)", type: "number" }),
+    defineField({ name: "welcomeOffer", title: "Complimentary offer shown on packages", type: "string" }),
+    defineField({ name: "priceGuarantee", title: "Price promise text", type: "text", rows: 2 }),
+    defineField({ name: "trust", title: "Trust badges", type: "array", of: [defineArrayMember({ type: "object", fields: [defineField({ name: "title", type: "string" }), defineField({ name: "text", type: "string" })] })] }),
+    defineField({ name: "bank", title: "Bank details (Pay Online page)", type: "object", fields: [
+      defineField({ name: "accountName", type: "string" }), defineField({ name: "bankName", type: "string" }), defineField({ name: "accountType", type: "string" }),
+      defineField({ name: "accountNumber", type: "string" }), defineField({ name: "ifsc", title: "IFSC", type: "string" }), defineField({ name: "branch", type: "string" }),
+    ] }),
+    defineField({ name: "upi", title: "UPI ID", type: "string" }),
+    defineField({ name: "leavingFrom", title: "Cities in the 'Leaving from' list", type: "array", of: [{ type: "string" }] }),
   ],
   preview: { prepare: () => ({ title: "Site settings" }) },
 });

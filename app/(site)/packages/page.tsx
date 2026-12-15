@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { Arrow } from "@/components/Decor";
-import PackageGrid from "@/components/PackageGrid";
+import PackageBrowser from "@/components/PackageBrowser";
 import PageHero from "@/components/PageHero";
 import Story from "@/components/Story";
 import TripFinder from "@/components/TripFinder";
 import { toCard } from "@/lib/cards";
-import { getPackages, getReviews, getSettings } from "@/lib/content";
+import { getDestinations, getPackages, getReviews, getSettings } from "@/lib/content";
 import { inr, waLink } from "@/lib/format";
 import { photo, PH } from "@/lib/photos";
 
@@ -20,15 +20,16 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function PackagesPage() {
-  const [pkgs, s, reviews] = await Promise.all([getPackages(), getSettings(), getReviews()]);
+  const [pkgs, s, reviews, dests] = await Promise.all([getPackages(), getSettings(), getReviews(), getDestinations()]);
   const cards = pkgs.map(toCard);
   return (
     <>
       <PageHero crumbs={[{ href: "/", label: "Home" }, { label: "Journeys" }]} img={photo(PH.lake, 2000)} title="Private journeys through Kashmir"
         text="Every journey is private and all-inclusive: handpicked hotels and houseboats, breakfast and dinner, your own cab and driver, airport transfers and sightseeing." />
-      <section className="sec">
+      <section className="sec" style={{ paddingTop: "clamp(50px,6vw,80px)" }}>
         <div className="wrap">
-          <PackageGrid packages={cards} heading={<div className="reveal"><div className="caps sm gold">{pkgs.length} journeys</div><h2 className="display md" style={{ marginTop: ".8rem" }}>Choose your Kashmir</h2></div>} />
+          <div className="reveal" style={{ marginBottom: "2rem" }}><div className="caps sm gold">{pkgs.length} journeys</div><h2 className="display md" style={{ marginTop: ".8rem" }}>Choose your Kashmir</h2></div>
+          <PackageBrowser packages={cards} destinations={dests.map((d) => ({ slug: d.slug, name: d.name }))} />
           <div className="custom-note reveal">
             <span className="script">Something different in mind?</span>
             <a href={waLink(s.whatsapp, "Hello Shahi Kashmir Tours! I'd like a custom Kashmir trip.")} target="_blank" rel="noopener" className="tlink">Design a custom trip <Arrow /></a>
